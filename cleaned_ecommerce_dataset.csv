@@ -1,0 +1,1501 @@
+Order ID,Customer ID,Product Name,Category,Quantity,Unit Price,Total Amount,Order Date,Payment Mode,Delivery Status,City or Region
+B-25601,CUST1000,Bookcases,Furniture,7,182.14,1274.98,2018-04-01,Cash,Delivered,Ahmedabad
+B-25601,CUST1001,Stole,Clothing,5,13.2,66.0,2018-04-01,Debit Card,Cancelled,Ahmedabad
+B-25601,CUST1002,Hankerchief,Clothing,3,2.67,8.01,2018-04-01,Debit Card,Cancelled,Ahmedabad
+B-25601,CUST1003,Electronic Games,Electronics,4,20.0,80.0,2018-04-01,Cash,Cancelled,Ahmedabad
+B-25602,CUST1004,Phones,Electronics,2,84.0,168.0,2018-04-01,Debit Card,Cancelled,Pune
+B-25602,CUST1005,Phones,Electronics,5,84.8,424.0,2018-04-01,Cash,Shipped,Pune
+B-25602,CUST1006,Phones,Electronics,4,654.25,2617.0,2018-04-01,Credit Card,Delivered,Pune
+B-25602,CUST1007,Saree,Clothing,3,187.0,561.0,2018-04-01,Cash,Shipped,Pune
+B-25602,CUST1008,Saree,Clothing,8,14.88,119.04,2018-04-01,Debit Card,Delivered,Pune
+B-25603,CUST1009,Trousers,Clothing,5,271.0,1355.0,2018-04-03,Cash,Delivered,Bhopal
+B-25603,CUST1010,Chairs,Furniture,1,24.0,24.0,2018-04-03,Debit Card,Shipped,Bhopal
+B-25603,CUST1011,Saree,Clothing,3,64.33,192.99,2018-04-03,Debit Card,Delivered,Bhopal
+B-25603,CUST1012,Trousers,Clothing,3,60.0,180.0,2018-04-03,Cash,Delivered,Bhopal
+B-25603,CUST1013,Stole,Clothing,4,29.0,116.0,2018-04-03,Debit Card,Delivered,Bhopal
+B-25603,CUST1014,Stole,Clothing,6,17.83,106.98,2018-04-03,Cash,Cancelled,Bhopal
+B-25603,CUST1015,Hankerchief,Clothing,2,6.0,12.0,2018-04-03,Debit Card,Shipped,Bhopal
+B-25603,CUST1016,Kurti,Clothing,1,38.0,38.0,2018-04-03,Cash,Delivered,Bhopal
+B-25604,CUST1017,T-Shirt,Clothing,2,32.5,65.0,2018-04-03,Credit Card,Delivered,Jaipur
+B-25604,CUST1018,Saree,Clothing,9,17.44,156.96,2018-04-03,Debit Card,Cancelled,Jaipur
+B-25605,CUST1019,Saree,Clothing,7,10.71,74.97,2018-04-05,Debit Card,Cancelled,Kolkata
+B-25606,CUST1020,Shirt,Clothing,2,43.5,87.0,2018-04-06,Cash,Shipped,Bangalore
+B-25607,CUST1021,Leggings,Clothing,4,12.5,50.0,2018-04-06,UPI,Shipped,Kashmir
+B-25608,CUST1022,Tables,Furniture,5,272.8,1364.0,2018-04-08,Debit Card,Cancelled,Chennai
+B-25608,CUST1023,Chairs,Furniture,3,158.67,476.01,2018-04-08,Debit Card,Delivered,Chennai
+B-25608,CUST1024,Hankerchief,Clothing,5,51.4,257.0,2018-04-08,UPI,Cancelled,Chennai
+B-25608,CUST1025,Printers,Electronics,6,142.67,856.02,2018-04-08,Cash,Shipped,Chennai
+B-25609,CUST1026,Electronic Games,Electronics,4,121.25,485.0,2018-04-09,Cash,Delivered,Lucknow
+B-25609,CUST1027,Saree,Clothing,4,6.25,25.0,2018-04-09,Cash,Delivered,Lucknow
+B-25610,CUST1028,Printers,Electronics,4,269.0,1076.0,2018-04-09,Debit Card,Shipped,Patna
+B-25610,CUST1029,Stole,Clothing,4,26.75,107.0,2018-04-09,Credit Card,Cancelled,Patna
+B-25610,CUST1030,Accessories,Electronics,5,13.6,68.0,2018-04-09,Credit Card,Cancelled,Patna
+B-25610,CUST1031,Printers,Electronics,6,130.17,781.02,2018-04-09,Credit Card,Delivered,Patna
+B-25610,CUST1032,Saree,Clothing,3,14.33,42.99,2018-04-09,Debit Card,Cancelled,Patna
+B-25610,CUST1033,Furnishings,Furniture,2,15.0,30.0,2018-04-09,UPI,Cancelled,Patna
+B-25611,CUST1034,Saree,Clothing,2,80.0,160.0,2018-04-11,UPI,Delivered,Thiruvananthapuram
+B-25612,CUST1035,Chairs,Furniture,2,129.5,259.0,2018-04-12,Debit Card,Cancelled,Chandigarh
+B-25613,CUST1036,Saree,Clothing,9,178.11,1602.99,2018-04-12,UPI,Shipped,Chandigarh
+B-25614,CUST1037,Bookcases,Furniture,4,123.5,494.0,2018-04-13,UPI,Cancelled,Simla
+B-25614,CUST1038,Electronic Games,Electronics,2,49.0,98.0,2018-04-13,Debit Card,Cancelled,Simla
+B-25615,CUST1039,Hankerchief,Clothing,5,13.6,68.0,2018-04-15,Credit Card,Shipped,Gangtok
+B-25616,CUST1040,Hankerchief,Clothing,5,8.4,42.0,2018-04-15,Credit Card,Cancelled,Goa
+B-25616,CUST1041,Stole,Clothing,5,23.2,116.0,2018-04-15,Credit Card,Cancelled,Goa
+B-25616,CUST1042,Hankerchief,Clothing,3,7.33,21.99,2018-04-15,Credit Card,Cancelled,Goa
+B-25616,CUST1043,Hankerchief,Clothing,3,4.67,14.01,2018-04-15,Cash,Cancelled,Goa
+B-25617,CUST1044,Electronic Games,Electronics,5,61.0,305.0,2018-04-17,UPI,Cancelled,Kohima
+B-25618,CUST1045,Bookcases,Furniture,1,362.0,362.0,2018-04-18,Cash,Delivered,Hyderabad
+B-25618,CUST1046,Hankerchief,Clothing,2,6.0,12.0,2018-04-18,Credit Card,Cancelled,Hyderabad
+B-25619,CUST1047,Saree,Clothing,8,44.12,352.96,2018-04-18,UPI,Delivered,Ahmedabad
+B-25620,CUST1048,Printers,Electronics,1,193.0,193.0,2018-04-20,Cash,Delivered,Pune
+B-25621,CUST1049,Electronic Games,Electronics,5,46.6,233.0,2018-04-20,Cash,Delivered,Bhopal
+B-25621,CUST1050,Electronic Games,Electronics,3,76.0,228.0,2018-04-20,Credit Card,Shipped,Bhopal
+B-25621,CUST1051,Phones,Electronics,3,111.0,333.0,2018-04-20,UPI,Delivered,Bhopal
+B-25622,CUST1052,Saree,Clothing,3,178.0,534.0,2018-04-22,Credit Card,Shipped,Jaipur
+B-25623,CUST1053,Stole,Clothing,4,13.25,53.0,2018-04-22,Debit Card,Delivered,Kolkata
+B-25623,CUST1054,Stole,Clothing,3,52.67,158.01,2018-04-22,Debit Card,Cancelled,Kolkata
+B-25623,CUST1055,Saree,Clothing,4,37.25,149.0,2018-04-22,Debit Card,Delivered,Kolkata
+B-25623,CUST1056,Stole,Clothing,2,52.5,105.0,2018-04-22,UPI,Delivered,Kolkata
+B-25624,CUST1057,Hankerchief,Clothing,3,8.67,26.01,2018-04-22,UPI,Delivered,Bangalore
+B-25625,CUST1058,Hankerchief,Clothing,2,48.5,97.0,2018-04-23,UPI,Shipped,Kashmir
+B-25625,CUST1059,Leggings,Clothing,3,19.67,59.01,2018-04-23,Credit Card,Shipped,Kashmir
+B-25625,CUST1060,Saree,Clothing,5,127.0,635.0,2018-04-23,Cash,Shipped,Kashmir
+B-25626,CUST1061,Phones,Electronics,1,46.0,46.0,2018-04-23,Credit Card,Delivered,Mumbai
+B-25626,CUST1062,Chairs,Furniture,3,367.67,1103.01,2018-04-23,UPI,Shipped,Mumbai
+B-25627,CUST1063,Stole,Clothing,4,13.75,55.0,2018-04-23,UPI,Cancelled,Indore
+B-25628,CUST1064,Skirt,Clothing,4,11.25,45.0,2018-04-24,Debit Card,Delivered,Patna
+B-25628,CUST1065,Saree,Clothing,4,6.0,24.0,2018-04-24,Debit Card,Shipped,Patna
+B-25628,CUST1066,Furnishings,Furniture,2,17.5,35.0,2018-04-24,UPI,Cancelled,Patna
+B-25629,CUST1067,Trousers,Clothing,3,520.0,1560.0,2018-04-24,Credit Card,Delivered,Thiruvananthapuram
+B-25630,CUST1068,Stole,Clothing,5,26.6,133.0,2018-04-24,Credit Card,Delivered,Chandigarh
+B-25630,CUST1069,Kurti,Clothing,5,22.8,114.0,2018-04-24,Credit Card,Shipped,Chandigarh
+B-25630,CUST1070,Phones,Electronics,2,71.5,143.0,2018-04-24,Credit Card,Cancelled,Chandigarh
+B-25630,CUST1071,Stole,Clothing,3,13.33,39.99,2018-04-24,Debit Card,Shipped,Chandigarh
+B-25630,CUST1072,T-Shirt,Clothing,4,8.5,34.0,2018-04-24,Debit Card,Shipped,Chandigarh
+B-25630,CUST1073,Kurti,Clothing,2,21.0,42.0,2018-04-24,Debit Card,Shipped,Chandigarh
+B-25631,CUST1074,Furnishings,Furniture,2,44.5,89.0,2018-04-24,UPI,Delivered,Chandigarh
+B-25632,CUST1075,Leggings,Clothing,2,9.5,19.0,2018-04-25,Cash,Cancelled,Simla
+B-25633,CUST1076,Phones,Electronics,4,62.25,249.0,2018-04-26,Debit Card,Delivered,Gangtok
+B-25633,CUST1077,Saree,Clothing,4,177.75,711.0,2018-04-26,Credit Card,Cancelled,Gangtok
+B-25633,CUST1078,Trousers,Clothing,2,248.0,496.0,2018-04-26,Credit Card,Shipped,Gangtok
+B-25634,CUST1079,Chairs,Furniture,3,129.67,389.01,2018-04-26,UPI,Shipped,Goa
+B-25635,CUST1080,Hankerchief,Clothing,3,13.33,39.99,2018-04-26,Debit Card,Cancelled,Kohima
+B-25635,CUST1081,Skirt,Clothing,2,11.5,23.0,2018-04-26,Cash,Cancelled,Kohima
+B-25635,CUST1082,Saree,Clothing,3,127.33,381.99,2018-04-26,UPI,Delivered,Kohima
+B-25636,CUST1083,Saree,Clothing,5,127.4,637.0,2018-04-26,Credit Card,Delivered,Mumbai
+B-25637,CUST1084,Shirt,Clothing,3,39.0,117.0,2018-04-26,Cash,Delivered,Indore
+B-25638,CUST1085,Bookcases,Furniture,3,60.67,182.01,2018-04-26,Cash,Cancelled,Pune
+B-25638,CUST1086,Furnishings,Furniture,8,110.0,880.0,2018-04-26,Credit Card,Delivered,Pune
+B-25638,CUST1087,Hankerchief,Clothing,3,51.33,153.99,2018-04-26,Credit Card,Cancelled,Pune
+B-25638,CUST1088,Printers,Electronics,3,272.0,816.0,2018-04-26,Cash,Cancelled,Pune
+B-25639,CUST1089,Phones,Electronics,3,543.0,1629.0,2018-04-27,Cash,Cancelled,Bhopal
+B-25640,CUST1090,Trousers,Clothing,2,34.0,68.0,2018-04-27,UPI,Cancelled,Jaipur
+B-25640,CUST1091,Hankerchief,Clothing,13,24.15,313.95,2018-04-27,Credit Card,Cancelled,Jaipur
+B-25640,CUST1092,Saree,Clothing,4,30.5,122.0,2018-04-27,UPI,Shipped,Jaipur
+B-25641,CUST1093,Furnishings,Furniture,1,22.0,22.0,2018-04-27,Cash,Cancelled,Kolkata
+B-25642,CUST1094,Shirt,Clothing,11,39.45,433.95,2018-04-28,UPI,Cancelled,Bangalore
+B-25643,CUST1095,Bookcases,Furniture,8,132.62,1060.96,2018-04-29,UPI,Shipped,Kashmir
+B-25643,CUST1096,Hankerchief,Clothing,2,25.0,50.0,2018-04-29,Debit Card,Delivered,Kashmir
+B-25643,CUST1097,Shirt,Clothing,4,9.25,37.0,2018-04-29,UPI,Cancelled,Kashmir
+B-25643,CUST1098,Electronic Games,Electronics,2,131.5,263.0,2018-04-29,Debit Card,Delivered,Kashmir
+B-25643,CUST1099,Electronic Games,Electronics,1,36.0,36.0,2018-04-29,Cash,Cancelled,Kashmir
+B-25644,CUST1100,Furnishings,Furniture,8,9.5,76.0,2018-04-30,Debit Card,Shipped,Mumbai
+B-25645,CUST1101,Phones,Electronics,4,68.25,273.0,2018-05-01,UPI,Cancelled,Indore
+B-25645,CUST1102,T-Shirt,Clothing,4,21.5,86.0,2018-05-01,Credit Card,Cancelled,Indore
+B-25645,CUST1103,Printers,Electronics,1,133.0,133.0,2018-05-01,UPI,Shipped,Indore
+B-25645,CUST1104,Phones,Electronics,5,36.6,183.0,2018-05-01,Credit Card,Shipped,Indore
+B-25646,CUST1105,Saree,Clothing,2,10.0,20.0,2018-05-01,Cash,Cancelled,Patna
+B-25647,CUST1106,Saree,Clothing,4,10.5,42.0,2018-05-03,Credit Card,Delivered,Thiruvananthapuram
+B-25648,CUST1107,Phones,Electronics,1,100.0,100.0,2018-05-04,Debit Card,Cancelled,Chandigarh
+B-25648,CUST1108,T-Shirt,Clothing,1,30.0,30.0,2018-05-04,Cash,Shipped,Chandigarh
+B-25648,CUST1109,Saree,Clothing,4,13.75,55.0,2018-05-04,Credit Card,Shipped,Chandigarh
+B-25648,CUST1110,Saree,Clothing,4,32.5,130.0,2018-05-04,UPI,Cancelled,Chandigarh
+B-25649,CUST1111,Stole,Clothing,2,13.5,27.0,2018-05-05,Debit Card,Delivered,Chandigarh
+B-25650,CUST1112,Printers,Electronics,2,122.5,245.0,2018-05-06,Cash,Cancelled,Mumbai
+B-25650,CUST1113,Saree,Clothing,2,105.5,211.0,2018-05-06,Debit Card,Shipped,Mumbai
+B-25650,CUST1114,Saree,Clothing,2,15.5,31.0,2018-05-06,Cash,Delivered,Mumbai
+B-25650,CUST1115,Stole,Clothing,2,14.0,28.0,2018-05-06,Debit Card,Cancelled,Mumbai
+B-25650,CUST1116,Saree,Clothing,5,102.4,512.0,2018-05-06,UPI,Cancelled,Mumbai
+B-25650,CUST1117,Electronic Games,Electronics,5,185.0,925.0,2018-05-06,Cash,Delivered,Mumbai
+B-25650,CUST1118,Saree,Clothing,2,119.0,238.0,2018-05-06,Cash,Delivered,Mumbai
+B-25650,CUST1119,Phones,Electronics,8,43.88,351.04,2018-05-06,Cash,Delivered,Mumbai
+B-25650,CUST1120,Trousers,Clothing,3,89.67,269.01,2018-05-06,Cash,Shipped,Mumbai
+B-25651,CUST1121,Bookcases,Furniture,4,50.0,200.0,2018-05-07,UPI,Cancelled,Indore
+B-25651,CUST1122,Stole,Clothing,3,14.67,44.01,2018-05-07,Debit Card,Delivered,Indore
+B-25651,CUST1123,Leggings,Clothing,1,7.0,7.0,2018-05-07,Cash,Cancelled,Indore
+B-25651,CUST1124,Skirt,Clothing,2,5.5,11.0,2018-05-07,Credit Card,Delivered,Indore
+B-25651,CUST1125,T-Shirt,Clothing,2,8.0,16.0,2018-05-07,Credit Card,Cancelled,Indore
+B-25651,CUST1126,Chairs,Furniture,3,57.33,171.99,2018-05-07,Debit Card,Cancelled,Indore
+B-25651,CUST1127,Shirt,Clothing,1,49.0,49.0,2018-05-07,Cash,Cancelled,Indore
+B-25651,CUST1128,Chairs,Furniture,7,117.57,822.99,2018-05-07,Cash,Shipped,Indore
+B-25651,CUST1129,Saree,Clothing,1,23.0,23.0,2018-05-07,Credit Card,Cancelled,Indore
+B-25651,CUST1130,Saree,Clothing,4,114.25,457.0,2018-05-07,Debit Card,Shipped,Indore
+B-25652,CUST1131,Skirt,Clothing,7,3.43,24.01,2018-05-08,UPI,Cancelled,Goa
+B-25652,CUST1132,Hankerchief,Clothing,5,5.0,25.0,2018-05-08,Credit Card,Shipped,Goa
+B-25652,CUST1133,Accessories,Electronics,3,58.0,174.0,2018-05-08,Credit Card,Shipped,Goa
+B-25652,CUST1134,Saree,Clothing,3,68.67,206.01,2018-05-08,Debit Card,Delivered,Goa
+B-25652,CUST1135,Leggings,Clothing,3,7.0,21.0,2018-05-08,Cash,Delivered,Goa
+B-25652,CUST1136,Leggings,Clothing,4,8.5,34.0,2018-05-08,Debit Card,Delivered,Goa
+B-25652,CUST1137,Hankerchief,Clothing,2,4.5,9.0,2018-05-08,Debit Card,Cancelled,Goa
+B-25653,CUST1138,Printers,Electronics,8,159.88,1279.04,2018-05-08,Debit Card,Shipped,Kohima
+B-25653,CUST1139,Saree,Clothing,2,14.0,28.0,2018-05-08,UPI,Delivered,Kohima
+B-25653,CUST1140,Phones,Electronics,7,61.0,427.0,2018-05-08,Credit Card,Shipped,Kohima
+B-25653,CUST1141,Accessories,Electronics,3,56.0,168.0,2018-05-08,Credit Card,Shipped,Kohima
+B-25653,CUST1142,Chairs,Furniture,8,165.88,1327.04,2018-05-08,UPI,Shipped,Kohima
+B-25653,CUST1143,Phones,Electronics,5,39.0,195.0,2018-05-08,UPI,Delivered,Kohima
+B-25653,CUST1144,Accessories,Electronics,1,115.0,115.0,2018-05-08,Cash,Cancelled,Kohima
+B-25653,CUST1145,Printers,Electronics,3,222.67,668.01,2018-05-08,Cash,Delivered,Kohima
+B-25653,CUST1146,Accessories,Electronics,8,28.38,227.04,2018-05-08,Credit Card,Cancelled,Kohima
+B-25654,CUST1147,Hankerchief,Clothing,3,11.33,33.99,2018-05-10,Cash,Shipped,Mumbai
+B-25654,CUST1148,Saree,Clothing,2,114.5,229.0,2018-05-10,Credit Card,Shipped,Mumbai
+B-25654,CUST1149,Saree,Clothing,3,18.0,54.0,2018-05-10,UPI,Shipped,Mumbai
+B-25654,CUST1150,Electronic Games,Electronics,2,134.5,269.0,2018-05-10,UPI,Delivered,Mumbai
+B-25654,CUST1151,Furnishings,Furniture,3,40.67,122.01,2018-05-10,UPI,Delivered,Mumbai
+B-25654,CUST1152,Stole,Clothing,2,52.5,105.0,2018-05-10,Credit Card,Shipped,Mumbai
+B-25654,CUST1153,Printers,Electronics,3,150.0,450.0,2018-05-10,Cash,Cancelled,Mumbai
+B-25654,CUST1154,Furnishings,Furniture,3,40.33,120.99,2018-05-10,UPI,Delivered,Mumbai
+B-25655,CUST1155,Hankerchief,Clothing,3,14.67,44.01,2018-05-11,Credit Card,Shipped,Indore
+B-25655,CUST1156,Hankerchief,Clothing,3,2.33,6.99,2018-05-11,UPI,Delivered,Indore
+B-25655,CUST1157,Saree,Clothing,9,44.0,396.0,2018-05-11,Cash,Cancelled,Indore
+B-25655,CUST1158,Trousers,Clothing,2,48.5,97.0,2018-05-11,Debit Card,Cancelled,Indore
+B-25655,CUST1159,Saree,Clothing,4,27.5,110.0,2018-05-11,Debit Card,Cancelled,Indore
+B-25655,CUST1160,Chairs,Furniture,7,44.57,311.99,2018-05-11,Credit Card,Shipped,Indore
+B-25655,CUST1161,Skirt,Clothing,2,4.5,9.0,2018-05-11,Credit Card,Shipped,Indore
+B-25655,CUST1162,Hankerchief,Clothing,1,6.0,6.0,2018-05-11,Credit Card,Shipped,Indore
+B-25655,CUST1163,Skirt,Clothing,8,9.25,74.0,2018-05-11,Credit Card,Delivered,Indore
+B-25656,CUST1164,Saree,Clothing,3,178.0,534.0,2018-05-11,Credit Card,Cancelled,Pune
+B-25656,CUST1165,Stole,Clothing,5,6.0,30.0,2018-05-11,Debit Card,Cancelled,Pune
+B-25656,CUST1166,Saree,Clothing,2,30.5,61.0,2018-05-11,Cash,Delivered,Pune
+B-25656,CUST1167,Hankerchief,Clothing,1,6.0,6.0,2018-05-11,Debit Card,Delivered,Pune
+B-25656,CUST1168,Hankerchief,Clothing,2,12.0,24.0,2018-05-11,Debit Card,Delivered,Pune
+B-25656,CUST1169,Hankerchief,Clothing,2,28.0,56.0,2018-05-11,Credit Card,Shipped,Pune
+B-25656,CUST1170,Saree,Clothing,2,203.0,406.0,2018-05-11,Cash,Cancelled,Pune
+B-25656,CUST1171,Electronic Games,Electronics,2,312.0,624.0,2018-05-11,Cash,Shipped,Pune
+B-25656,CUST1172,Skirt,Clothing,9,11.22,100.98,2018-05-11,Credit Card,Delivered,Pune
+B-25656,CUST1173,Saree,Clothing,7,198.43,1389.01,2018-05-11,Debit Card,Cancelled,Pune
+B-25656,CUST1174,Printers,Electronics,5,130.2,651.0,2018-05-11,Cash,Delivered,Pune
+B-25656,CUST1175,Hankerchief,Clothing,3,4.33,12.99,2018-05-11,Debit Card,Shipped,Pune
+B-25657,CUST1176,Electronic Games,Electronics,4,255.25,1021.0,2018-05-13,Debit Card,Cancelled,Bhopal
+B-25657,CUST1177,Saree,Clothing,5,6.4,32.0,2018-05-13,Cash,Cancelled,Bhopal
+B-25657,CUST1178,Phones,Electronics,6,55.33,331.98,2018-05-13,Credit Card,Shipped,Bhopal
+B-25657,CUST1179,Chairs,Furniture,4,72.0,288.0,2018-05-13,Debit Card,Shipped,Bhopal
+B-25658,CUST1180,T-Shirt,Clothing,2,13.5,27.0,2018-05-14,Debit Card,Shipped,Jaipur
+B-25659,CUST1181,T-Shirt,Clothing,7,21.14,147.98,2018-05-15,Cash,Cancelled,Kolkata
+B-25660,CUST1182,Saree,Clothing,3,81.67,245.01,2018-05-16,Cash,Shipped,Bangalore
+B-25661,CUST1183,Hankerchief,Clothing,3,6.33,18.99,2018-05-17,Debit Card,Cancelled,Kashmir
+B-25661,CUST1184,Chairs,Furniture,3,74.67,224.01,2018-05-17,Cash,Shipped,Kashmir
+B-25661,CUST1185,Chairs,Furniture,2,29.0,58.0,2018-05-17,Credit Card,Cancelled,Kashmir
+B-25661,CUST1186,Chairs,Furniture,5,29.0,145.0,2018-05-17,Cash,Delivered,Kashmir
+B-25661,CUST1187,Chairs,Furniture,2,27.5,55.0,2018-05-17,Cash,Cancelled,Kashmir
+B-25661,CUST1188,Hankerchief,Clothing,2,3.5,7.0,2018-05-17,Cash,Delivered,Kashmir
+B-25662,CUST1189,T-Shirt,Clothing,2,12.0,24.0,2018-05-17,Cash,Delivered,Mumbai
+B-25662,CUST1190,Electronic Games,Electronics,1,86.0,86.0,2018-05-17,Debit Card,Shipped,Mumbai
+B-25662,CUST1191,Furnishings,Furniture,11,35.0,385.0,2018-05-17,UPI,Shipped,Mumbai
+B-25663,CUST1192,Printers,Electronics,2,147.0,294.0,2018-05-19,Credit Card,Shipped,Indore
+B-25664,CUST1193,Phones,Electronics,4,111.0,444.0,2018-05-20,Credit Card,Shipped,Patna
+B-25664,CUST1194,Phones,Electronics,2,392.5,785.0,2018-05-20,UPI,Delivered,Patna
+B-25664,CUST1195,Phones,Electronics,2,129.0,258.0,2018-05-20,UPI,Delivered,Patna
+B-25664,CUST1196,Bookcases,Furniture,1,83.0,83.0,2018-05-20,UPI,Shipped,Patna
+B-25665,CUST1197,Accessories,Electronics,4,41.5,166.0,2018-05-21,Debit Card,Cancelled,Thiruvananthapuram
+B-25666,CUST1198,Electronic Games,Electronics,7,133.43,934.01,2018-05-22,Cash,Delivered,Chandigarh
+B-25667,CUST1199,Hankerchief,Clothing,4,2.75,11.0,2018-05-23,UPI,Cancelled,Chandigarh
+B-25667,CUST1200,Skirt,Clothing,5,8.2,41.0,2018-05-23,Debit Card,Shipped,Chandigarh
+B-25667,CUST1201,Saree,Clothing,3,114.67,344.01,2018-05-23,Cash,Shipped,Chandigarh
+B-25667,CUST1202,Printers,Electronics,8,128.75,1030.0,2018-05-23,Cash,Shipped,Chandigarh
+B-25667,CUST1203,Bookcases,Furniture,4,129.0,516.0,2018-05-23,Cash,Cancelled,Chandigarh
+B-25668,CUST1204,Furnishings,Furniture,3,41.0,123.0,2018-05-24,Debit Card,Cancelled,Simla
+B-25669,CUST1205,Tables,Furniture,2,305.0,610.0,2018-05-25,Debit Card,Shipped,Gangtok
+B-25670,CUST1206,Stole,Clothing,3,24.67,74.01,2018-05-25,UPI,Shipped,Goa
+B-25670,CUST1207,Hankerchief,Clothing,2,12.0,24.0,2018-05-25,Debit Card,Cancelled,Goa
+B-25670,CUST1208,Hankerchief,Clothing,1,14.0,14.0,2018-05-25,Debit Card,Shipped,Goa
+B-25670,CUST1209,Bookcases,Furniture,2,328.0,656.0,2018-05-25,Cash,Shipped,Goa
+B-25671,CUST1210,Trousers,Clothing,3,277.33,831.99,2018-05-27,UPI,Delivered,Kohima
+B-25672,CUST1211,Stole,Clothing,1,27.0,27.0,2018-05-28,UPI,Delivered,Hyderabad
+B-25673,CUST1212,Saree,Clothing,5,28.6,143.0,2018-05-28,UPI,Shipped,Ahmedabad
+B-25673,CUST1213,Saree,Clothing,5,8.8,44.0,2018-05-28,Debit Card,Shipped,Ahmedabad
+B-25673,CUST1214,Shirt,Clothing,4,11.25,45.0,2018-05-28,Cash,Shipped,Ahmedabad
+B-25673,CUST1215,Saree,Clothing,1,16.0,16.0,2018-05-28,Debit Card,Cancelled,Ahmedabad
+B-25673,CUST1216,T-Shirt,Clothing,3,12.33,36.99,2018-05-28,UPI,Cancelled,Ahmedabad
+B-25674,CUST1217,Skirt,Clothing,5,3.4,17.0,2018-05-28,Debit Card,Cancelled,Pune
+B-25675,CUST1218,Saree,Clothing,9,103.22,928.98,2018-05-31,UPI,Delivered,Bhopal
+B-25676,CUST1219,Electronic Games,Electronics,4,85.5,342.0,2018-06-01,Cash,Shipped,Jaipur
+B-25676,CUST1220,Trousers,Clothing,5,252.6,1263.0,2018-06-01,Credit Card,Cancelled,Jaipur
+B-25676,CUST1221,Tables,Furniture,2,337.0,674.0,2018-06-01,Credit Card,Shipped,Jaipur
+B-25676,CUST1222,Shirt,Clothing,3,10.67,32.01,2018-06-01,UPI,Cancelled,Jaipur
+B-25676,CUST1223,Shirt,Clothing,4,19.75,79.0,2018-06-01,Credit Card,Delivered,Jaipur
+B-25677,CUST1224,Accessories,Electronics,1,20.0,20.0,2018-06-02,Credit Card,Cancelled,Kolkata
+B-25678,CUST1225,Saree,Clothing,3,21.33,63.99,2018-06-03,UPI,Delivered,Bangalore
+B-25678,CUST1226,Skirt,Clothing,2,3.5,7.0,2018-06-03,Cash,Shipped,Bangalore
+B-25678,CUST1227,Phones,Electronics,1,327.0,327.0,2018-06-03,Cash,Shipped,Bangalore
+B-25678,CUST1228,Shirt,Clothing,2,13.5,27.0,2018-06-03,Cash,Shipped,Bangalore
+B-25679,CUST1229,Saree,Clothing,1,76.0,76.0,2018-06-04,Debit Card,Delivered,Mumbai
+B-25680,CUST1230,Saree,Clothing,3,24.33,72.99,2018-06-04,UPI,Cancelled,Indore
+B-25681,CUST1231,Accessories,Electronics,3,22.67,68.01,2018-06-04,Cash,Shipped,Indore
+B-25681,CUST1232,Trousers,Clothing,7,74.71,522.97,2018-06-04,Credit Card,Cancelled,Indore
+B-25681,CUST1233,Saree,Clothing,1,44.0,44.0,2018-06-04,Cash,Cancelled,Indore
+B-25681,CUST1234,Chairs,Furniture,2,121.5,243.0,2018-06-04,Debit Card,Shipped,Indore
+B-25681,CUST1235,Phones,Electronics,3,541.67,1625.01,2018-06-04,Cash,Delivered,Indore
+B-25681,CUST1236,Electronic Games,Electronics,7,156.57,1095.99,2018-06-04,Debit Card,Cancelled,Indore
+B-25682,CUST1237,Phones,Electronics,11,49.55,545.05,2018-06-07,Credit Card,Cancelled,Patna
+B-25683,CUST1238,Printers,Electronics,3,144.33,432.99,2018-06-08,UPI,Cancelled,Thiruvananthapuram
+B-25683,CUST1239,Phones,Electronics,4,61.25,245.0,2018-06-08,UPI,Delivered,Thiruvananthapuram
+B-25683,CUST1240,Furnishings,Furniture,3,51.67,155.01,2018-06-08,Cash,Delivered,Thiruvananthapuram
+B-25683,CUST1241,Stole,Clothing,5,29.6,148.0,2018-06-08,Credit Card,Delivered,Thiruvananthapuram
+B-25683,CUST1242,Saree,Clothing,6,14.33,85.98,2018-06-08,Credit Card,Delivered,Thiruvananthapuram
+B-25684,CUST1243,Chairs,Furniture,2,67.0,134.0,2018-06-09,Cash,Cancelled,Mumbai
+B-25685,CUST1244,Furnishings,Furniture,2,25.5,51.0,2018-06-10,Cash,Delivered,Indore
+B-25685,CUST1245,Phones,Electronics,3,176.33,528.99,2018-06-10,Debit Card,Delivered,Indore
+B-25685,CUST1246,Furnishings,Furniture,3,88.0,264.0,2018-06-10,Debit Card,Cancelled,Indore
+B-25685,CUST1247,Shirt,Clothing,4,11.25,45.0,2018-06-10,Debit Card,Delivered,Indore
+B-25686,CUST1248,Saree,Clothing,2,190.5,381.0,2018-06-11,Debit Card,Cancelled,Simla
+B-25686,CUST1249,Printers,Electronics,3,110.67,332.01,2018-06-11,Debit Card,Delivered,Simla
+B-25686,CUST1250,Tables,Furniture,6,304.83,1828.98,2018-06-11,Cash,Cancelled,Simla
+B-25687,CUST1251,Stole,Clothing,1,17.0,17.0,2018-06-11,Debit Card,Delivered,Mumbai
+B-25687,CUST1252,Saree,Clothing,2,178.5,357.0,2018-06-11,Credit Card,Delivered,Mumbai
+B-25687,CUST1253,T-Shirt,Clothing,3,17.0,51.0,2018-06-11,Credit Card,Cancelled,Mumbai
+B-25687,CUST1254,Saree,Clothing,5,77.4,387.0,2018-06-11,Cash,Delivered,Mumbai
+B-25687,CUST1255,Kurti,Clothing,4,3.5,14.0,2018-06-11,Debit Card,Cancelled,Mumbai
+B-25688,CUST1256,Saree,Clothing,5,70.4,352.0,2018-06-11,Credit Card,Shipped,Indore
+B-25689,CUST1257,Electronic Games,Electronics,3,156.33,468.99,2018-06-14,UPI,Shipped,Mumbai
+B-25689,CUST1258,Stole,Clothing,2,48.5,97.0,2018-06-14,Cash,Shipped,Mumbai
+B-25689,CUST1259,Stole,Clothing,3,49.67,149.01,2018-06-14,Debit Card,Delivered,Mumbai
+B-25690,CUST1260,Skirt,Clothing,3,10.33,30.99,2018-06-15,Debit Card,Delivered,Indore
+B-25691,CUST1261,Saree,Clothing,4,178.5,714.0,2018-06-16,Cash,Delivered,Mumbai
+B-25691,CUST1262,Stole,Clothing,3,25.0,75.0,2018-06-16,UPI,Shipped,Mumbai
+B-25691,CUST1263,Stole,Clothing,3,5.67,17.01,2018-06-16,Credit Card,Cancelled,Mumbai
+B-25692,CUST1264,Furnishings,Furniture,7,20.14,140.98,2018-06-17,Debit Card,Shipped,Indore
+B-25693,CUST1265,Hankerchief,Clothing,9,8.44,75.96,2018-06-18,Credit Card,Cancelled,Bhopal
+B-25693,CUST1266,Saree,Clothing,6,105.33,631.98,2018-06-18,Debit Card,Delivered,Bhopal
+B-25693,CUST1267,Saree,Clothing,6,5.33,31.98,2018-06-18,Credit Card,Shipped,Bhopal
+B-25693,CUST1268,Phones,Electronics,1,68.0,68.0,2018-06-18,Debit Card,Delivered,Bhopal
+B-25693,CUST1269,T-Shirt,Clothing,5,16.4,82.0,2018-06-18,Cash,Delivered,Bhopal
+B-25693,CUST1270,Phones,Electronics,1,72.0,72.0,2018-06-18,Debit Card,Shipped,Bhopal
+B-25693,CUST1271,Skirt,Clothing,2,6.5,13.0,2018-06-18,UPI,Delivered,Bhopal
+B-25694,CUST1272,T-Shirt,Clothing,7,23.86,167.02,2018-06-18,Credit Card,Delivered,Jaipur
+B-25695,CUST1273,Shirt,Clothing,9,19.0,171.0,2018-06-18,UPI,Cancelled,Kolkata
+B-25696,CUST1274,Phones,Electronics,3,39.0,117.0,2018-06-21,Cash,Delivered,Bangalore
+B-25696,CUST1275,Saree,Clothing,1,116.0,116.0,2018-06-21,Cash,Delivered,Bangalore
+B-25696,CUST1276,Printers,Electronics,3,295.67,887.01,2018-06-21,Debit Card,Shipped,Bangalore
+B-25696,CUST1277,Saree,Clothing,4,68.75,275.0,2018-06-21,UPI,Cancelled,Bangalore
+B-25696,CUST1278,Kurti,Clothing,3,14.67,44.01,2018-06-21,Credit Card,Delivered,Bangalore
+B-25696,CUST1279,Saree,Clothing,3,56.0,168.0,2018-06-21,Debit Card,Shipped,Bangalore
+B-25697,CUST1280,Accessories,Electronics,3,38.0,114.0,2018-06-22,Credit Card,Cancelled,Kashmir
+B-25697,CUST1281,Printers,Electronics,8,162.5,1300.0,2018-06-22,Credit Card,Cancelled,Kashmir
+B-25697,CUST1282,Skirt,Clothing,1,4.0,4.0,2018-06-22,UPI,Delivered,Kashmir
+B-25697,CUST1283,Phones,Electronics,1,73.0,73.0,2018-06-22,Cash,Shipped,Kashmir
+B-25697,CUST1284,Stole,Clothing,3,22.33,66.99,2018-06-22,UPI,Delivered,Kashmir
+B-25697,CUST1285,Printers,Electronics,5,64.4,322.0,2018-06-22,UPI,Shipped,Kashmir
+B-25697,CUST1286,Trousers,Clothing,3,38.33,114.99,2018-06-22,Credit Card,Shipped,Kashmir
+B-25698,CUST1287,Kurti,Clothing,5,17.4,87.0,2018-06-23,UPI,Delivered,Chennai
+B-25698,CUST1288,Hankerchief,Clothing,4,6.75,27.0,2018-06-23,Debit Card,Shipped,Chennai
+B-25698,CUST1289,Saree,Clothing,3,69.0,207.0,2018-06-23,Debit Card,Delivered,Chennai
+B-25698,CUST1290,Chairs,Furniture,8,64.5,516.0,2018-06-23,Credit Card,Delivered,Chennai
+B-25698,CUST1291,Hankerchief,Clothing,1,7.0,7.0,2018-06-23,Cash,Delivered,Chennai
+B-25698,CUST1292,Phones,Electronics,2,32.5,65.0,2018-06-23,Credit Card,Delivered,Chennai
+B-25699,CUST1293,Furnishings,Furniture,1,20.0,20.0,2018-06-24,UPI,Delivered,Lucknow
+B-25699,CUST1294,Stole,Clothing,2,24.5,49.0,2018-06-24,UPI,Cancelled,Lucknow
+B-25699,CUST1295,Leggings,Clothing,5,6.8,34.0,2018-06-24,UPI,Delivered,Lucknow
+B-25699,CUST1296,Accessories,Electronics,1,21.0,21.0,2018-06-24,Debit Card,Cancelled,Lucknow
+B-25700,CUST1297,Shirt,Clothing,5,25.8,129.0,2018-06-25,UPI,Delivered,Mumbai
+B-25700,CUST1298,Stole,Clothing,3,14.67,44.01,2018-06-25,Debit Card,Cancelled,Mumbai
+B-25700,CUST1299,Hankerchief,Clothing,2,3.5,7.0,2018-06-25,UPI,Delivered,Mumbai
+B-25701,CUST1300,Skirt,Clothing,2,5.0,10.0,2018-06-26,UPI,Shipped,Indore
+B-25701,CUST1301,Shirt,Clothing,3,11.0,33.0,2018-06-26,Credit Card,Delivered,Indore
+B-25701,CUST1302,Chairs,Furniture,2,49.0,98.0,2018-06-26,Credit Card,Shipped,Indore
+B-25701,CUST1303,Hankerchief,Clothing,5,6.6,33.0,2018-06-26,UPI,Shipped,Indore
+B-25702,CUST1304,Shirt,Clothing,3,25.0,75.0,2018-06-27,Cash,Shipped,Mumbai
+B-25702,CUST1305,Chairs,Furniture,9,47.11,423.99,2018-06-27,UPI,Cancelled,Mumbai
+B-25702,CUST1306,Saree,Clothing,4,7.75,31.0,2018-06-27,Debit Card,Cancelled,Mumbai
+B-25702,CUST1307,Tables,Furniture,3,313.67,941.01,2018-06-27,Cash,Delivered,Mumbai
+B-25702,CUST1308,Saree,Clothing,3,102.0,306.0,2018-06-27,UPI,Delivered,Mumbai
+B-25703,CUST1309,Furnishings,Furniture,2,21.0,42.0,2018-06-28,Debit Card,Shipped,Indore
+B-25703,CUST1310,Stole,Clothing,2,8.5,17.0,2018-06-28,Cash,Shipped,Indore
+B-25703,CUST1311,Hankerchief,Clothing,5,6.4,32.0,2018-06-28,Credit Card,Shipped,Indore
+B-25703,CUST1312,Hankerchief,Clothing,9,25.67,231.03,2018-06-28,Credit Card,Shipped,Indore
+B-25703,CUST1313,Kurti,Clothing,4,5.5,22.0,2018-06-28,Cash,Shipped,Indore
+B-25703,CUST1314,Saree,Clothing,4,24.25,97.0,2018-06-28,Debit Card,Cancelled,Indore
+B-25703,CUST1315,Saree,Clothing,4,11.75,47.0,2018-06-28,Credit Card,Delivered,Indore
+B-25703,CUST1316,Shirt,Clothing,9,20.67,186.03,2018-06-28,Cash,Delivered,Indore
+B-25704,CUST1317,Accessories,Electronics,3,42.0,126.0,2018-06-29,Cash,Delivered,Mumbai
+B-25704,CUST1318,Phones,Electronics,3,34.0,102.0,2018-06-29,Cash,Delivered,Mumbai
+B-25705,CUST1319,Electronic Games,Electronics,2,23.0,46.0,2018-06-30,Cash,Shipped,Indore
+B-25706,CUST1320,Stole,Clothing,4,7.75,31.0,2018-07-01,Cash,Shipped,Goa
+B-25707,CUST1321,Stole,Clothing,1,8.0,8.0,2018-07-01,Credit Card,Shipped,Mumbai
+B-25708,CUST1322,Furnishings,Furniture,8,23.88,191.04,2018-07-01,Credit Card,Cancelled,Indore
+B-25708,CUST1323,Phones,Electronics,5,141.8,709.0,2018-07-01,UPI,Shipped,Indore
+B-25708,CUST1324,Stole,Clothing,7,11.57,80.99,2018-07-01,Debit Card,Cancelled,Indore
+B-25708,CUST1325,Stole,Clothing,2,16.0,32.0,2018-07-01,Cash,Cancelled,Indore
+B-25709,CUST1326,Saree,Clothing,7,4.71,32.97,2018-07-01,UPI,Cancelled,Indore
+B-25709,CUST1327,Chairs,Furniture,1,41.0,41.0,2018-07-01,Cash,Shipped,Indore
+B-25710,CUST1328,Furnishings,Furniture,6,36.0,216.0,2018-07-05,Cash,Cancelled,Pune
+B-25710,CUST1329,Furnishings,Furniture,7,88.0,616.0,2018-07-05,UPI,Shipped,Pune
+B-25710,CUST1330,Leggings,Clothing,1,10.0,10.0,2018-07-05,UPI,Delivered,Pune
+B-25710,CUST1331,Skirt,Clothing,4,6.25,25.0,2018-07-05,UPI,Shipped,Pune
+B-25710,CUST1332,T-Shirt,Clothing,4,13.25,53.0,2018-07-05,Debit Card,Cancelled,Pune
+B-25710,CUST1333,T-Shirt,Clothing,1,13.0,13.0,2018-07-05,Cash,Cancelled,Pune
+B-25711,CUST1334,Hankerchief,Clothing,4,25.0,100.0,2018-07-06,Cash,Shipped,Bhopal
+B-25712,CUST1335,Phones,Electronics,3,64.33,192.99,2018-07-07,UPI,Delivered,Jaipur
+B-25713,CUST1336,Chairs,Furniture,4,39.5,158.0,2018-07-08,Debit Card,Delivered,Kolkata
+B-25714,CUST1337,Hankerchief,Clothing,2,5.5,11.0,2018-07-09,UPI,Cancelled,Bangalore
+B-25714,CUST1338,Shirt,Clothing,7,48.57,339.99,2018-07-09,Credit Card,Cancelled,Bangalore
+B-25715,CUST1339,Phones,Electronics,3,138.67,416.01,2018-07-10,Debit Card,Delivered,Kashmir
+B-25716,CUST1340,Saree,Clothing,4,14.5,58.0,2018-07-11,Credit Card,Shipped,Chennai
+B-25717,CUST1341,Saree,Clothing,3,187.0,561.0,2018-07-12,Debit Card,Cancelled,Lucknow
+B-25717,CUST1342,Saree,Clothing,5,27.6,138.0,2018-07-12,Credit Card,Delivered,Lucknow
+B-25717,CUST1343,Shirt,Clothing,3,30.0,90.0,2018-07-12,Cash,Cancelled,Lucknow
+B-25717,CUST1344,Chairs,Furniture,2,27.5,55.0,2018-07-12,Cash,Delivered,Lucknow
+B-25718,CUST1345,Bookcases,Furniture,1,371.0,371.0,2018-07-12,Credit Card,Shipped,Mumbai
+B-25718,CUST1346,Bookcases,Furniture,3,153.33,459.99,2018-07-12,Cash,Shipped,Mumbai
+B-25719,CUST1347,Stole,Clothing,2,14.5,29.0,2018-07-12,Cash,Cancelled,Indore
+B-25720,CUST1348,Chairs,Furniture,1,30.0,30.0,2018-07-15,Credit Card,Shipped,Chandigarh
+B-25721,CUST1349,Skirt,Clothing,7,4.14,28.98,2018-07-16,Debit Card,Shipped,Chandigarh
+B-25721,CUST1350,Shirt,Clothing,5,38.2,191.0,2018-07-16,UPI,Cancelled,Chandigarh
+B-25721,CUST1351,Phones,Electronics,2,74.5,149.0,2018-07-16,Cash,Delivered,Chandigarh
+B-25722,CUST1352,Stole,Clothing,8,6.0,48.0,2018-07-17,Debit Card,Cancelled,Simla
+B-25723,CUST1353,Stole,Clothing,1,26.0,26.0,2018-07-18,Cash,Shipped,Mumbai
+B-25723,CUST1354,Stole,Clothing,2,8.0,16.0,2018-07-18,Debit Card,Shipped,Mumbai
+B-25723,CUST1355,Leggings,Clothing,2,6.0,12.0,2018-07-18,Debit Card,Delivered,Mumbai
+B-25723,CUST1356,Electronic Games,Electronics,3,25.33,75.99,2018-07-18,Debit Card,Cancelled,Mumbai
+B-25724,CUST1357,Bookcases,Furniture,2,84.0,168.0,2018-07-19,Cash,Cancelled,Indore
+B-25725,CUST1358,Hankerchief,Clothing,7,3.29,23.03,2018-07-20,Credit Card,Delivered,Kohima
+B-25725,CUST1359,Stole,Clothing,2,13.0,26.0,2018-07-20,Credit Card,Shipped,Kohima
+B-25725,CUST1360,Electronic Games,Electronics,4,36.0,144.0,2018-07-20,Credit Card,Shipped,Kohima
+B-25726,CUST1361,Bookcases,Furniture,8,61.25,490.0,2018-07-21,Credit Card,Shipped,Mumbai
+B-25727,CUST1362,Leggings,Clothing,6,9.5,57.0,2018-07-22,Debit Card,Delivered,Indore
+B-25727,CUST1363,Trousers,Clothing,4,81.75,327.0,2018-07-22,Credit Card,Shipped,Indore
+B-25728,CUST1364,Printers,Electronics,4,263.75,1055.0,2018-07-22,UPI,Cancelled,Pune
+B-25728,CUST1365,Phones,Electronics,2,385.5,771.0,2018-07-22,UPI,Delivered,Pune
+B-25728,CUST1366,Saree,Clothing,4,80.5,322.0,2018-07-22,UPI,Shipped,Pune
+B-25729,CUST1367,Phones,Electronics,4,387.25,1549.0,2018-07-22,UPI,Cancelled,Bhopal
+B-25730,CUST1368,Phones,Electronics,3,381.67,1145.01,2018-07-22,Cash,Shipped,Jaipur
+B-25730,CUST1369,Chairs,Furniture,4,118.25,473.0,2018-07-22,Cash,Cancelled,Jaipur
+B-25730,CUST1370,Stole,Clothing,5,19.2,96.0,2018-07-22,Debit Card,Cancelled,Jaipur
+B-25730,CUST1371,Hankerchief,Clothing,2,9.0,18.0,2018-07-22,Cash,Cancelled,Jaipur
+B-25730,CUST1372,Accessories,Electronics,4,46.75,187.0,2018-07-22,UPI,Delivered,Jaipur
+B-25730,CUST1373,Chairs,Furniture,3,27.67,83.01,2018-07-22,UPI,Cancelled,Jaipur
+B-25731,CUST1374,Furnishings,Furniture,8,16.38,131.04,2018-07-26,Credit Card,Delivered,Kolkata
+B-25732,CUST1375,Stole,Clothing,2,8.0,16.0,2018-07-27,Credit Card,Delivered,Bangalore
+B-25733,CUST1376,Stole,Clothing,7,6.14,42.98,2018-07-28,Cash,Delivered,Mumbai
+B-25733,CUST1377,Stole,Clothing,2,15.0,30.0,2018-07-28,Credit Card,Cancelled,Mumbai
+B-25733,CUST1378,Hankerchief,Clothing,4,5.75,23.0,2018-07-28,Cash,Cancelled,Mumbai
+B-25734,CUST1379,Electronic Games,Electronics,3,36.0,108.0,2018-07-29,Credit Card,Delivered,Indore
+B-25735,CUST1380,Hankerchief,Clothing,3,4.0,12.0,2018-07-30,Cash,Cancelled,Lucknow
+B-25735,CUST1381,Skirt,Clothing,2,3.5,7.0,2018-07-30,UPI,Delivered,Lucknow
+B-25735,CUST1382,Hankerchief,Clothing,1,15.0,15.0,2018-07-30,Cash,Cancelled,Lucknow
+B-25736,CUST1383,Skirt,Clothing,5,6.2,31.0,2018-07-31,UPI,Shipped,Mumbai
+B-25737,CUST1384,Trousers,Clothing,3,62.33,186.99,2018-08-01,Credit Card,Delivered,Indore
+B-25738,CUST1385,Furnishings,Furniture,2,35.0,70.0,2018-08-02,Cash,Shipped,Chandigarh
+B-25738,CUST1386,Saree,Clothing,3,24.0,72.0,2018-08-02,Credit Card,Cancelled,Chandigarh
+B-25738,CUST1387,Saree,Clothing,6,178.17,1069.02,2018-08-02,UPI,Shipped,Chandigarh
+B-25738,CUST1388,Phones,Electronics,2,74.0,148.0,2018-08-02,Debit Card,Delivered,Chandigarh
+B-25739,CUST1389,Chairs,Furniture,2,66.5,133.0,2018-08-03,UPI,Delivered,Chandigarh
+B-25740,CUST1390,Stole,Clothing,3,13.33,39.99,2018-08-03,Cash,Delivered,Mumbai
+B-25740,CUST1391,Skirt,Clothing,2,3.5,7.0,2018-08-03,UPI,Cancelled,Mumbai
+B-25740,CUST1392,Saree,Clothing,2,29.0,58.0,2018-08-03,Debit Card,Shipped,Mumbai
+B-25741,CUST1393,Electronic Games,Electronics,7,68.86,482.02,2018-08-03,UPI,Shipped,Indore
+B-25742,CUST1394,Skirt,Clothing,2,5.5,11.0,2018-08-03,UPI,Shipped,Goa
+B-25743,CUST1395,Saree,Clothing,5,28.6,143.0,2018-08-07,Credit Card,Shipped,Kohima
+B-25743,CUST1396,Saree,Clothing,1,9.0,9.0,2018-08-07,Debit Card,Delivered,Kohima
+B-25743,CUST1397,Trousers,Clothing,2,251.5,503.0,2018-08-07,Cash,Cancelled,Kohima
+B-25743,CUST1398,Stole,Clothing,3,24.67,74.01,2018-08-07,Credit Card,Cancelled,Kohima
+B-25743,CUST1399,Hankerchief,Clothing,4,14.0,56.0,2018-08-07,Credit Card,Shipped,Kohima
+B-25744,CUST1400,Printers,Electronics,6,62.17,373.02,2018-08-08,Debit Card,Delivered,Hyderabad
+B-25745,CUST1401,Stole,Clothing,3,14.67,44.01,2018-08-09,UPI,Cancelled,Ahmedabad
+B-25745,CUST1402,Saree,Clothing,11,26.91,296.01,2018-08-09,Cash,Delivered,Ahmedabad
+B-25745,CUST1403,Bookcases,Furniture,5,134.0,670.0,2018-08-09,Credit Card,Cancelled,Ahmedabad
+B-25745,CUST1404,Furnishings,Furniture,5,26.4,132.0,2018-08-09,Debit Card,Shipped,Ahmedabad
+B-25746,CUST1405,Saree,Clothing,2,43.5,87.0,2018-08-10,UPI,Cancelled,Pune
+B-25747,CUST1406,Bookcases,Furniture,2,438.5,877.0,2018-08-11,Credit Card,Delivered,Bhopal
+B-25748,CUST1407,Shirt,Clothing,4,35.25,141.0,2018-08-12,Debit Card,Shipped,Jaipur
+B-25748,CUST1408,Phones,Electronics,3,74.67,224.01,2018-08-12,Credit Card,Cancelled,Jaipur
+B-25748,CUST1409,Leggings,Clothing,2,4.0,8.0,2018-08-12,Credit Card,Shipped,Jaipur
+B-25748,CUST1410,Electronic Games,Electronics,2,23.5,47.0,2018-08-12,Debit Card,Delivered,Jaipur
+B-25749,CUST1411,Bookcases,Furniture,3,350.67,1052.01,2018-08-13,Cash,Shipped,Mumbai
+B-25750,CUST1412,Chairs,Furniture,2,106.0,212.0,2018-08-14,Credit Card,Cancelled,Indore
+B-25750,CUST1413,Skirt,Clothing,12,3.5,42.0,2018-08-14,UPI,Shipped,Indore
+B-25750,CUST1414,Saree,Clothing,2,104.0,208.0,2018-08-14,Debit Card,Delivered,Indore
+B-25750,CUST1415,Stole,Clothing,3,7.33,21.99,2018-08-14,UPI,Shipped,Indore
+B-25750,CUST1416,Furnishings,Furniture,7,77.0,539.0,2018-08-14,Cash,Cancelled,Indore
+B-25750,CUST1417,Furnishings,Furniture,2,39.0,78.0,2018-08-14,Debit Card,Shipped,Indore
+B-25750,CUST1418,Saree,Clothing,2,10.0,20.0,2018-08-14,Credit Card,Delivered,Indore
+B-25750,CUST1419,Shirt,Clothing,1,19.0,19.0,2018-08-14,UPI,Cancelled,Indore
+B-25750,CUST1420,Bookcases,Furniture,1,73.0,73.0,2018-08-14,UPI,Shipped,Indore
+B-25751,CUST1421,Kurti,Clothing,1,10.0,10.0,2018-08-14,Cash,Delivered,Mumbai
+B-25751,CUST1422,Leggings,Clothing,2,7.0,14.0,2018-08-14,UPI,Shipped,Mumbai
+B-25751,CUST1423,Phones,Electronics,2,34.0,68.0,2018-08-14,Credit Card,Delivered,Mumbai
+B-25751,CUST1424,Phones,Electronics,2,53.0,106.0,2018-08-14,UPI,Shipped,Mumbai
+B-25751,CUST1425,Saree,Clothing,2,21.5,43.0,2018-08-14,UPI,Delivered,Mumbai
+B-25751,CUST1426,Shirt,Clothing,3,14.33,42.99,2018-08-14,Cash,Cancelled,Mumbai
+B-25751,CUST1427,Electronic Games,Electronics,2,267.0,534.0,2018-08-14,Debit Card,Shipped,Mumbai
+B-25751,CUST1428,Hankerchief,Clothing,3,10.67,32.01,2018-08-14,Credit Card,Shipped,Mumbai
+B-25751,CUST1429,Hankerchief,Clothing,6,10.83,64.98,2018-08-14,Debit Card,Delivered,Mumbai
+B-25751,CUST1430,Electronic Games,Electronics,2,110.5,221.0,2018-08-14,Cash,Shipped,Mumbai
+B-25752,CUST1431,Bookcases,Furniture,9,151.22,1360.98,2018-08-14,UPI,Cancelled,Indore
+B-25752,CUST1432,Electronic Games,Electronics,9,84.56,761.04,2018-08-14,Credit Card,Cancelled,Indore
+B-25752,CUST1433,Stole,Clothing,5,15.2,76.0,2018-08-14,UPI,Delivered,Indore
+B-25752,CUST1434,T-Shirt,Clothing,6,15.17,91.02,2018-08-14,Cash,Shipped,Indore
+B-25752,CUST1435,Hankerchief,Clothing,2,4.0,8.0,2018-08-14,Debit Card,Delivered,Indore
+B-25752,CUST1436,Printers,Electronics,6,122.5,735.0,2018-08-14,UPI,Shipped,Indore
+B-25752,CUST1437,Chairs,Furniture,1,33.0,33.0,2018-08-14,Credit Card,Delivered,Indore
+B-25753,CUST1438,Kurti,Clothing,5,12.4,62.0,2018-08-17,UPI,Delivered,Lucknow
+B-25753,CUST1439,Hankerchief,Clothing,2,13.5,27.0,2018-08-17,Debit Card,Delivered,Lucknow
+B-25753,CUST1440,Accessories,Electronics,3,21.67,65.01,2018-08-17,UPI,Cancelled,Lucknow
+B-25753,CUST1441,Furnishings,Furniture,5,9.4,47.0,2018-08-17,UPI,Shipped,Lucknow
+B-25753,CUST1442,Trousers,Clothing,6,56.83,340.98,2018-08-17,Debit Card,Shipped,Lucknow
+B-25753,CUST1443,T-Shirt,Clothing,5,21.4,107.0,2018-08-17,Debit Card,Delivered,Lucknow
+B-25753,CUST1444,T-Shirt,Clothing,7,22.0,154.0,2018-08-17,UPI,Shipped,Lucknow
+B-25753,CUST1445,Accessories,Electronics,6,103.33,619.98,2018-08-17,Credit Card,Delivered,Lucknow
+B-25753,CUST1446,Stole,Clothing,8,9.62,76.96,2018-08-17,Credit Card,Delivered,Lucknow
+B-25754,CUST1447,Kurti,Clothing,7,10.29,72.03,2018-08-18,Credit Card,Shipped,Patna
+B-25754,CUST1448,Leggings,Clothing,5,8.2,41.0,2018-08-18,UPI,Cancelled,Patna
+B-25754,CUST1449,Saree,Clothing,2,15.0,30.0,2018-08-18,Cash,Delivered,Patna
+B-25754,CUST1450,Stole,Clothing,4,23.25,93.0,2018-08-18,Cash,Delivered,Patna
+B-25754,CUST1451,Skirt,Clothing,3,6.33,18.99,2018-08-18,Credit Card,Delivered,Patna
+B-25754,CUST1452,Skirt,Clothing,3,3.0,9.0,2018-08-18,Credit Card,Shipped,Patna
+B-25754,CUST1453,Saree,Clothing,5,63.8,319.0,2018-08-18,UPI,Shipped,Patna
+B-25754,CUST1454,Printers,Electronics,2,131.0,262.0,2018-08-18,Debit Card,Cancelled,Patna
+B-25755,CUST1455,Saree,Clothing,3,12.33,36.99,2018-08-19,Cash,Cancelled,Thiruvananthapuram
+B-25755,CUST1456,Bookcases,Furniture,2,128.5,257.0,2018-08-19,Credit Card,Delivered,Thiruvananthapuram
+B-25755,CUST1457,Stole,Clothing,5,16.0,80.0,2018-08-19,Cash,Delivered,Thiruvananthapuram
+B-25755,CUST1458,Saree,Clothing,5,64.2,321.0,2018-08-19,Credit Card,Cancelled,Thiruvananthapuram
+B-25755,CUST1459,Stole,Clothing,2,23.5,47.0,2018-08-19,Cash,Cancelled,Thiruvananthapuram
+B-25755,CUST1460,Bookcases,Furniture,4,148.25,593.0,2018-08-19,Debit Card,Cancelled,Thiruvananthapuram
+B-25755,CUST1461,Chairs,Furniture,2,67.0,134.0,2018-08-19,Debit Card,Cancelled,Thiruvananthapuram
+B-25755,CUST1462,Trousers,Clothing,3,569.67,1709.01,2018-08-19,UPI,Cancelled,Thiruvananthapuram
+B-25755,CUST1463,Saree,Clothing,2,13.5,27.0,2018-08-19,Debit Card,Shipped,Thiruvananthapuram
+B-25756,CUST1464,Phones,Electronics,4,116.25,465.0,2018-08-20,UPI,Delivered,Mumbai
+B-25756,CUST1465,Printers,Electronics,2,321.5,643.0,2018-08-20,Cash,Shipped,Mumbai
+B-25756,CUST1466,Bookcases,Furniture,3,68.0,204.0,2018-08-20,Cash,Delivered,Mumbai
+B-25756,CUST1467,Bookcases,Furniture,5,145.8,729.0,2018-08-20,Debit Card,Delivered,Mumbai
+B-25756,CUST1468,Leggings,Clothing,4,7.25,29.0,2018-08-20,UPI,Delivered,Mumbai
+B-25757,CUST1469,Skirt,Clothing,4,4.25,17.0,2018-08-21,Credit Card,Cancelled,Indore
+B-25757,CUST1470,T-Shirt,Clothing,5,6.8,34.0,2018-08-21,Credit Card,Delivered,Indore
+B-25757,CUST1471,Furnishings,Furniture,2,49.0,98.0,2018-08-21,UPI,Shipped,Indore
+B-25757,CUST1472,Trousers,Clothing,7,450.14,3150.98,2018-08-21,Debit Card,Cancelled,Indore
+B-25757,CUST1473,Stole,Clothing,2,26.5,53.0,2018-08-21,Debit Card,Cancelled,Indore
+B-25757,CUST1474,Stole,Clothing,3,55.0,165.0,2018-08-21,Cash,Shipped,Indore
+B-25757,CUST1475,Stole,Clothing,8,26.38,211.04,2018-08-21,UPI,Shipped,Indore
+B-25757,CUST1476,Hankerchief,Clothing,7,15.14,105.98,2018-08-21,UPI,Shipped,Indore
+B-25757,CUST1477,Hankerchief,Clothing,1,14.0,14.0,2018-08-21,Cash,Delivered,Indore
+B-25757,CUST1478,Hankerchief,Clothing,3,5.67,17.01,2018-08-21,Cash,Cancelled,Indore
+B-25757,CUST1479,Skirt,Clothing,5,9.2,46.0,2018-08-21,Debit Card,Delivered,Indore
+B-25758,CUST1480,Stole,Clothing,1,8.0,8.0,2018-08-22,Credit Card,Shipped,Simla
+B-25759,CUST1481,Hankerchief,Clothing,6,3.33,19.98,2018-08-23,UPI,Cancelled,Gangtok
+B-25760,CUST1482,Printers,Electronics,5,64.4,322.0,2018-08-24,UPI,Delivered,Goa
+B-25761,CUST1483,Bookcases,Furniture,5,437.6,2188.0,2018-08-25,Debit Card,Delivered,Mumbai
+B-25761,CUST1484,Electronic Games,Electronics,3,109.33,327.99,2018-08-25,Credit Card,Shipped,Mumbai
+B-25761,CUST1485,Phones,Electronics,7,59.71,417.97,2018-08-25,Cash,Delivered,Mumbai
+B-25761,CUST1486,Saree,Clothing,3,13.33,39.99,2018-08-25,Debit Card,Delivered,Mumbai
+B-25761,CUST1487,Saree,Clothing,1,102.0,102.0,2018-08-25,Credit Card,Cancelled,Mumbai
+B-25761,CUST1488,Electronic Games,Electronics,9,29.22,262.98,2018-08-25,Cash,Shipped,Mumbai
+B-25762,CUST1489,Electronic Games,Electronics,7,188.0,1316.0,2018-08-26,Cash,Delivered,Indore
+B-25762,CUST1490,Skirt,Clothing,3,9.0,27.0,2018-08-26,Debit Card,Cancelled,Indore
+B-25762,CUST1491,Saree,Clothing,2,49.0,98.0,2018-08-26,Credit Card,Shipped,Indore
+B-25763,CUST1492,Chairs,Furniture,3,19.33,57.99,2018-08-27,UPI,Delivered,Ahmedabad
+B-25764,CUST1493,T-Shirt,Clothing,5,23.8,119.0,2018-08-28,Cash,Shipped,Pune
+B-25764,CUST1494,Phones,Electronics,2,382.5,765.0,2018-08-28,Debit Card,Cancelled,Pune
+B-25764,CUST1495,Kurti,Clothing,2,13.0,26.0,2018-08-28,UPI,Delivered,Pune
+B-25764,CUST1496,Saree,Clothing,2,12.0,24.0,2018-08-28,UPI,Shipped,Pune
+B-25765,CUST1497,Stole,Clothing,3,46.33,138.99,2018-08-29,Debit Card,Delivered,Bhopal
+B-25766,CUST1498,Saree,Clothing,2,110.0,220.0,2018-08-30,Credit Card,Cancelled,Jaipur
+B-25767,CUST1499,Electronic Games,Electronics,3,99.67,299.01,2018-08-31,UPI,Shipped,Kolkata
+B-25767,CUST1500,Kurti,Clothing,2,4.5,9.0,2018-08-31,Cash,Shipped,Kolkata
+B-25767,CUST1501,Accessories,Electronics,2,37.0,74.0,2018-08-31,Credit Card,Delivered,Kolkata
+B-25767,CUST1502,Saree,Clothing,3,9.67,29.01,2018-08-31,Debit Card,Cancelled,Kolkata
+B-25767,CUST1503,Saree,Clothing,2,24.0,48.0,2018-08-31,Credit Card,Shipped,Kolkata
+B-25768,CUST1504,Trousers,Clothing,6,263.67,1582.02,2018-09-01,Cash,Shipped,Bangalore
+B-25769,CUST1505,Saree,Clothing,2,177.5,355.0,2018-09-02,Credit Card,Delivered,Mumbai
+B-25770,CUST1506,Bookcases,Furniture,3,125.0,375.0,2018-09-02,UPI,Delivered,Indore
+B-25770,CUST1507,Bookcases,Furniture,2,149.5,299.0,2018-09-02,Debit Card,Shipped,Indore
+B-25770,CUST1508,Chairs,Furniture,12,23.92,287.04,2018-09-02,Cash,Delivered,Indore
+B-25770,CUST1509,Furnishings,Furniture,1,110.0,110.0,2018-09-02,UPI,Shipped,Indore
+B-25771,CUST1510,Hankerchief,Clothing,3,49.33,147.99,2018-09-02,Credit Card,Shipped,Lucknow
+B-25772,CUST1511,Printers,Electronics,4,295.75,1183.0,2018-09-02,Credit Card,Shipped,Patna
+B-25773,CUST1512,Chairs,Furniture,3,82.67,248.01,2018-09-06,UPI,Delivered,Thiruvananthapuram
+B-25773,CUST1513,Saree,Clothing,4,21.25,85.0,2018-09-06,UPI,Cancelled,Thiruvananthapuram
+B-25773,CUST1514,Saree,Clothing,2,12.0,24.0,2018-09-06,UPI,Delivered,Thiruvananthapuram
+B-25773,CUST1515,Electronic Games,Electronics,2,104.5,209.0,2018-09-06,Debit Card,Shipped,Thiruvananthapuram
+B-25773,CUST1516,Chairs,Furniture,3,74.67,224.01,2018-09-06,Debit Card,Shipped,Thiruvananthapuram
+B-25774,CUST1517,Furnishings,Furniture,2,19.0,38.0,2018-09-07,Debit Card,Delivered,Chandigarh
+B-25775,CUST1518,Stole,Clothing,2,25.0,50.0,2018-09-08,Cash,Cancelled,Chandigarh
+B-25776,CUST1519,Kurti,Clothing,2,23.5,47.0,2018-09-09,Debit Card,Cancelled,Mumbai
+B-25777,CUST1520,Accessories,Electronics,4,15.25,61.0,2018-09-10,UPI,Delivered,Indore
+B-25777,CUST1521,Kurti,Clothing,4,17.25,69.0,2018-09-10,Credit Card,Shipped,Indore
+B-25777,CUST1522,T-Shirt,Clothing,7,8.43,59.01,2018-09-10,Debit Card,Delivered,Indore
+B-25777,CUST1523,Kurti,Clothing,6,19.5,117.0,2018-09-10,Cash,Shipped,Indore
+B-25777,CUST1524,Printers,Electronics,4,269.0,1076.0,2018-09-10,UPI,Shipped,Indore
+B-25778,CUST1525,Printers,Electronics,6,251.0,1506.0,2018-09-11,Cash,Cancelled,Mumbai
+B-25778,CUST1526,Saree,Clothing,6,18.17,109.02,2018-09-11,Credit Card,Shipped,Mumbai
+B-25778,CUST1527,Saree,Clothing,5,186.6,933.0,2018-09-11,Debit Card,Cancelled,Mumbai
+B-25778,CUST1528,Electronic Games,Electronics,4,181.0,724.0,2018-09-11,Debit Card,Shipped,Mumbai
+B-25779,CUST1529,Tables,Furniture,3,453.67,1361.01,2018-09-12,Cash,Delivered,Indore
+B-25780,CUST1530,Phones,Electronics,3,45.67,137.01,2018-09-13,Credit Card,Delivered,Hyderabad
+B-25781,CUST1531,Hankerchief,Clothing,8,7.5,60.0,2018-09-14,Debit Card,Cancelled,Ahmedabad
+B-25781,CUST1532,T-Shirt,Clothing,2,15.0,30.0,2018-09-14,Debit Card,Shipped,Ahmedabad
+B-25781,CUST1533,Trousers,Clothing,5,153.4,767.0,2018-09-14,Cash,Delivered,Ahmedabad
+B-25781,CUST1534,Stole,Clothing,2,22.5,45.0,2018-09-14,Debit Card,Delivered,Ahmedabad
+B-25781,CUST1535,Kurti,Clothing,4,6.25,25.0,2018-09-14,UPI,Shipped,Ahmedabad
+B-25781,CUST1536,Printers,Electronics,7,83.43,584.01,2018-09-14,Debit Card,Cancelled,Ahmedabad
+B-25782,CUST1537,Chairs,Furniture,7,47.86,335.02,2018-09-15,Debit Card,Delivered,Mumbai
+B-25783,CUST1538,Stole,Clothing,1,25.0,25.0,2018-09-15,UPI,Shipped,Indore
+B-25783,CUST1539,Hankerchief,Clothing,2,15.0,30.0,2018-09-15,UPI,Cancelled,Indore
+B-25783,CUST1540,Leggings,Clothing,6,5.5,33.0,2018-09-15,Debit Card,Cancelled,Indore
+B-25783,CUST1541,Shirt,Clothing,3,7.0,21.0,2018-09-15,Debit Card,Delivered,Indore
+B-25783,CUST1542,Hankerchief,Clothing,2,13.0,26.0,2018-09-15,Debit Card,Shipped,Indore
+B-25784,CUST1543,Hankerchief,Clothing,1,15.0,15.0,2018-09-15,Debit Card,Delivered,Jaipur
+B-25785,CUST1544,Saree,Clothing,3,198.33,594.99,2018-09-15,UPI,Shipped,Kolkata
+B-25785,CUST1545,T-Shirt,Clothing,2,22.5,45.0,2018-09-15,Cash,Delivered,Kolkata
+B-25785,CUST1546,Saree,Clothing,3,64.0,192.0,2018-09-15,Cash,Shipped,Kolkata
+B-25785,CUST1547,Saree,Clothing,3,8.67,26.01,2018-09-15,Debit Card,Delivered,Kolkata
+B-25786,CUST1548,Bookcases,Furniture,5,370.8,1854.0,2018-09-19,Credit Card,Cancelled,Bangalore
+B-25786,CUST1549,Tables,Furniture,3,207.67,623.01,2018-09-19,Cash,Delivered,Bangalore
+B-25786,CUST1550,Stole,Clothing,3,14.67,44.01,2018-09-19,UPI,Shipped,Bangalore
+B-25786,CUST1551,Skirt,Clothing,3,5.67,17.01,2018-09-19,UPI,Delivered,Bangalore
+B-25787,CUST1552,Saree,Clothing,7,79.43,556.01,2018-09-20,UPI,Delivered,Kashmir
+B-25787,CUST1553,Shirt,Clothing,3,13.33,39.99,2018-09-20,Debit Card,Delivered,Kashmir
+B-25787,CUST1554,Accessories,Electronics,8,28.62,228.96,2018-09-20,Credit Card,Cancelled,Kashmir
+B-25787,CUST1555,Furnishings,Furniture,4,35.0,140.0,2018-09-20,Debit Card,Shipped,Kashmir
+B-25788,CUST1556,Stole,Clothing,1,12.0,12.0,2018-09-21,Cash,Delivered,Chennai
+B-25789,CUST1557,Kurti,Clothing,1,30.0,30.0,2018-09-22,Debit Card,Cancelled,Lucknow
+B-25789,CUST1558,Bookcases,Furniture,5,62.6,313.0,2018-09-22,Credit Card,Delivered,Lucknow
+B-25789,CUST1559,Furnishings,Furniture,9,7.44,66.96,2018-09-22,Credit Card,Cancelled,Lucknow
+B-25790,CUST1560,Electronic Games,Electronics,1,42.0,42.0,2018-09-23,Debit Card,Delivered,Patna
+B-25791,CUST1561,Saree,Clothing,2,126.5,253.0,2018-09-24,Credit Card,Delivered,Thiruvananthapuram
+B-25791,CUST1562,Saree,Clothing,7,80.71,564.97,2018-09-24,Debit Card,Cancelled,Thiruvananthapuram
+B-25791,CUST1563,Saree,Clothing,3,58.33,174.99,2018-09-24,Debit Card,Shipped,Thiruvananthapuram
+B-25792,CUST1564,Stole,Clothing,3,24.67,74.01,2018-09-24,Credit Card,Delivered,Mumbai
+B-25793,CUST1565,Hankerchief,Clothing,5,8.0,40.0,2018-09-24,UPI,Cancelled,Indore
+B-25793,CUST1566,Kurti,Clothing,6,10.5,63.0,2018-09-24,Credit Card,Cancelled,Indore
+B-25793,CUST1567,Hankerchief,Clothing,4,15.0,60.0,2018-09-24,Debit Card,Delivered,Indore
+B-25793,CUST1568,Saree,Clothing,4,64.25,257.0,2018-09-24,Debit Card,Delivered,Indore
+B-25793,CUST1569,Skirt,Clothing,4,6.0,24.0,2018-09-24,Credit Card,Delivered,Indore
+B-25793,CUST1570,Hankerchief,Clothing,3,6.0,18.0,2018-09-24,Cash,Cancelled,Indore
+B-25793,CUST1571,Saree,Clothing,11,127.45,1401.95,2018-09-24,Cash,Cancelled,Indore
+B-25794,CUST1572,Accessories,Electronics,6,29.33,175.98,2018-09-24,Debit Card,Delivered,Simla
+B-25795,CUST1573,Phones,Electronics,2,138.0,276.0,2018-09-24,UPI,Delivered,Gangtok
+B-25796,CUST1574,Saree,Clothing,1,37.0,37.0,2018-09-24,Credit Card,Shipped,Mumbai
+B-25796,CUST1575,Accessories,Electronics,1,28.0,28.0,2018-09-24,Debit Card,Delivered,Mumbai
+B-25796,CUST1576,Chairs,Furniture,5,47.8,239.0,2018-09-24,Credit Card,Shipped,Mumbai
+B-25796,CUST1577,Stole,Clothing,7,11.14,77.98,2018-09-24,UPI,Shipped,Mumbai
+B-25796,CUST1578,Saree,Clothing,6,105.33,631.98,2018-09-24,Cash,Delivered,Mumbai
+B-25796,CUST1579,Trousers,Clothing,2,279.5,559.0,2018-09-24,Credit Card,Cancelled,Mumbai
+B-25796,CUST1580,Saree,Clothing,3,49.33,147.99,2018-09-24,Credit Card,Shipped,Mumbai
+B-25797,CUST1581,Accessories,Electronics,4,244.0,976.0,2018-09-30,Credit Card,Cancelled,Indore
+B-25797,CUST1582,Bookcases,Furniture,2,74.0,148.0,2018-09-30,Credit Card,Cancelled,Indore
+B-25797,CUST1583,Chairs,Furniture,9,45.89,413.01,2018-09-30,Cash,Delivered,Indore
+B-25797,CUST1584,Saree,Clothing,5,17.8,89.0,2018-09-30,Cash,Shipped,Indore
+B-25797,CUST1585,Tables,Furniture,5,326.0,1630.0,2018-09-30,Credit Card,Shipped,Indore
+B-25797,CUST1586,Hankerchief,Clothing,2,15.5,31.0,2018-09-30,Debit Card,Cancelled,Indore
+B-25798,CUST1587,Saree,Clothing,2,189.5,379.0,2018-10-01,Credit Card,Shipped,Hyderabad
+B-25798,CUST1588,Printers,Electronics,2,224.0,448.0,2018-10-01,UPI,Shipped,Hyderabad
+B-25798,CUST1589,Bookcases,Furniture,13,217.69,2829.97,2018-10-01,Cash,Shipped,Hyderabad
+B-25798,CUST1590,Stole,Clothing,2,23.5,47.0,2018-10-01,Debit Card,Cancelled,Hyderabad
+B-25798,CUST1591,Stole,Clothing,3,12.67,38.01,2018-10-01,Debit Card,Shipped,Hyderabad
+B-25798,CUST1592,Hankerchief,Clothing,4,15.25,61.0,2018-10-01,Credit Card,Shipped,Hyderabad
+B-25799,CUST1593,Saree,Clothing,3,68.33,204.99,2018-10-01,Cash,Cancelled,Ahmedabad
+B-25799,CUST1594,Saree,Clothing,4,11.75,47.0,2018-10-01,Debit Card,Shipped,Ahmedabad
+B-25799,CUST1595,Chairs,Furniture,2,22.5,45.0,2018-10-01,UPI,Cancelled,Ahmedabad
+B-25799,CUST1596,Stole,Clothing,5,14.0,70.0,2018-10-01,Credit Card,Shipped,Ahmedabad
+B-25800,CUST1597,Accessories,Electronics,9,13.56,122.04,2018-10-01,Debit Card,Shipped,Pune
+B-25800,CUST1598,Leggings,Clothing,3,7.0,21.0,2018-10-01,Debit Card,Shipped,Pune
+B-25800,CUST1599,Hankerchief,Clothing,7,6.43,45.01,2018-10-01,Credit Card,Delivered,Pune
+B-25801,CUST1600,Saree,Clothing,4,16.0,64.0,2018-10-01,Debit Card,Delivered,Bhopal
+B-25801,CUST1601,Stole,Clothing,2,24.5,49.0,2018-10-01,Credit Card,Delivered,Bhopal
+B-25801,CUST1602,Leggings,Clothing,4,5.25,21.0,2018-10-01,Debit Card,Delivered,Bhopal
+B-25801,CUST1603,T-Shirt,Clothing,1,15.0,15.0,2018-10-01,UPI,Delivered,Bhopal
+B-25802,CUST1604,Saree,Clothing,5,5.4,27.0,2018-10-05,Debit Card,Delivered,Mumbai
+B-25802,CUST1605,Accessories,Electronics,11,57.55,633.05,2018-10-05,Debit Card,Shipped,Mumbai
+B-25802,CUST1606,Skirt,Clothing,2,6.5,13.0,2018-10-05,Cash,Cancelled,Mumbai
+B-25802,CUST1607,Shirt,Clothing,1,23.0,23.0,2018-10-05,UPI,Delivered,Mumbai
+B-25802,CUST1608,Stole,Clothing,2,47.5,95.0,2018-10-05,UPI,Delivered,Mumbai
+B-25803,CUST1609,Trousers,Clothing,3,35.33,105.99,2018-10-05,Cash,Shipped,Indore
+B-25803,CUST1610,Electronic Games,Electronics,1,269.0,269.0,2018-10-05,Debit Card,Cancelled,Indore
+B-25803,CUST1611,Trousers,Clothing,1,536.0,536.0,2018-10-05,Credit Card,Delivered,Indore
+B-25803,CUST1612,Shirt,Clothing,5,27.4,137.0,2018-10-05,Debit Card,Cancelled,Indore
+B-25803,CUST1613,Printers,Electronics,2,378.5,757.0,2018-10-05,UPI,Cancelled,Indore
+B-25803,CUST1614,Chairs,Furniture,3,170.33,510.99,2018-10-05,UPI,Cancelled,Indore
+B-25803,CUST1615,Stole,Clothing,4,46.25,185.0,2018-10-05,UPI,Cancelled,Indore
+B-25803,CUST1616,Saree,Clothing,6,127.5,765.0,2018-10-05,Credit Card,Cancelled,Indore
+B-25804,CUST1617,T-Shirt,Clothing,5,31.2,156.0,2018-10-05,Debit Card,Delivered,Bangalore
+B-25804,CUST1618,Printers,Electronics,3,107.0,321.0,2018-10-05,Cash,Shipped,Bangalore
+B-25805,CUST1619,Chairs,Furniture,2,56.0,112.0,2018-10-05,Credit Card,Shipped,Mumbai
+B-25806,CUST1620,Tables,Furniture,4,158.0,632.0,2018-10-06,Debit Card,Cancelled,Indore
+B-25807,CUST1621,Stole,Clothing,1,16.0,16.0,2018-10-07,Credit Card,Delivered,Lucknow
+B-25808,CUST1622,Leggings,Clothing,6,10.5,63.0,2018-10-08,Debit Card,Cancelled,Patna
+B-25808,CUST1623,Electronic Games,Electronics,3,48.67,146.01,2018-10-08,Cash,Cancelled,Patna
+B-25808,CUST1624,Stole,Clothing,2,29.5,59.0,2018-10-08,Debit Card,Shipped,Patna
+B-25808,CUST1625,Hankerchief,Clothing,4,52.5,210.0,2018-10-08,UPI,Shipped,Patna
+B-25809,CUST1626,Hankerchief,Clothing,3,51.33,153.99,2018-10-09,Cash,Delivered,Thiruvananthapuram
+B-25809,CUST1627,Hankerchief,Clothing,1,53.0,53.0,2018-10-09,Debit Card,Cancelled,Thiruvananthapuram
+B-25810,CUST1628,Hankerchief,Clothing,4,6.5,26.0,2018-10-10,Debit Card,Shipped,Chandigarh
+B-25810,CUST1629,Saree,Clothing,6,186.67,1120.02,2018-10-10,Cash,Shipped,Chandigarh
+B-25810,CUST1630,Shirt,Clothing,3,15.0,45.0,2018-10-10,Debit Card,Delivered,Chandigarh
+B-25810,CUST1631,Accessories,Electronics,3,102.33,306.99,2018-10-10,UPI,Delivered,Chandigarh
+B-25810,CUST1632,Stole,Clothing,2,46.0,92.0,2018-10-10,UPI,Delivered,Chandigarh
+B-25810,CUST1633,Hankerchief,Clothing,5,5.8,29.0,2018-10-10,Credit Card,Cancelled,Chandigarh
+B-25811,CUST1634,Hankerchief,Clothing,4,31.5,126.0,2018-10-10,Debit Card,Cancelled,Mumbai
+B-25812,CUST1635,Hankerchief,Clothing,5,51.8,259.0,2018-10-10,Debit Card,Shipped,Indore
+B-25813,CUST1636,Chairs,Furniture,7,130.14,910.98,2018-10-10,Debit Card,Cancelled,Mumbai
+B-25814,CUST1637,T-Shirt,Clothing,7,16.86,118.02,2018-10-10,Credit Card,Delivered,Indore
+B-25814,CUST1638,Saree,Clothing,4,115.5,462.0,2018-10-10,Credit Card,Shipped,Indore
+B-25815,CUST1639,Stole,Clothing,2,17.5,35.0,2018-10-10,UPI,Delivered,Kohima
+B-25816,CUST1640,Stole,Clothing,8,48.88,391.04,2018-10-12,Cash,Delivered,Hyderabad
+B-25817,CUST1641,Printers,Electronics,5,148.6,743.0,2018-10-13,Cash,Shipped,Mumbai
+B-25818,CUST1642,Hankerchief,Clothing,9,8.33,74.97,2018-10-14,Cash,Shipped,Indore
+B-25818,CUST1643,Kurti,Clothing,4,9.0,36.0,2018-10-14,Credit Card,Delivered,Indore
+B-25818,CUST1644,Leggings,Clothing,2,16.0,32.0,2018-10-14,Credit Card,Cancelled,Indore
+B-25818,CUST1645,Furnishings,Furniture,2,47.0,94.0,2018-10-14,UPI,Shipped,Indore
+B-25818,CUST1646,Hankerchief,Clothing,4,7.0,28.0,2018-10-14,Cash,Cancelled,Indore
+B-25819,CUST1647,Electronic Games,Electronics,3,139.0,417.0,2018-10-15,UPI,Shipped,Bhopal
+B-25820,CUST1648,Chairs,Furniture,1,119.0,119.0,2018-10-16,Debit Card,Shipped,Jaipur
+B-25821,CUST1649,Stole,Clothing,4,15.0,60.0,2018-10-16,Debit Card,Cancelled,Kolkata
+B-25821,CUST1650,Hankerchief,Clothing,1,17.0,17.0,2018-10-16,Credit Card,Delivered,Kolkata
+B-25821,CUST1651,Accessories,Electronics,3,41.67,125.01,2018-10-16,Credit Card,Shipped,Kolkata
+B-25822,CUST1652,Saree,Clothing,2,17.0,34.0,2018-10-18,Credit Card,Shipped,Bangalore
+B-25823,CUST1653,Electronic Games,Electronics,8,262.88,2103.04,2018-10-18,Debit Card,Delivered,Mumbai
+B-25823,CUST1654,Furnishings,Furniture,2,52.0,104.0,2018-10-18,UPI,Delivered,Mumbai
+B-25823,CUST1655,Accessories,Electronics,1,59.0,59.0,2018-10-18,Debit Card,Cancelled,Mumbai
+B-25823,CUST1656,Furnishings,Furniture,2,51.5,103.0,2018-10-18,Cash,Shipped,Mumbai
+B-25824,CUST1657,Furnishings,Furniture,2,50.5,101.0,2018-10-20,Credit Card,Cancelled,Indore
+B-25825,CUST1658,Phones,Electronics,5,182.2,911.0,2018-10-21,Cash,Cancelled,Indore
+B-25825,CUST1659,Stole,Clothing,6,19.17,115.02,2018-10-21,Debit Card,Cancelled,Indore
+B-25825,CUST1660,Saree,Clothing,5,28.0,140.0,2018-10-21,Credit Card,Shipped,Indore
+B-25826,CUST1661,Printers,Electronics,2,318.5,637.0,2018-10-22,UPI,Cancelled,Mumbai
+B-25827,CUST1662,Chairs,Furniture,3,52.0,156.0,2018-10-23,Debit Card,Cancelled,Indore
+B-25828,CUST1663,Saree,Clothing,3,179.0,537.0,2018-10-24,Cash,Delivered,Chandigarh
+B-25828,CUST1664,Leggings,Clothing,1,15.0,15.0,2018-10-24,Debit Card,Shipped,Chandigarh
+B-25828,CUST1665,Saree,Clothing,3,42.67,128.01,2018-10-24,Debit Card,Cancelled,Chandigarh
+B-25828,CUST1666,Saree,Clothing,5,44.4,222.0,2018-10-24,Cash,Shipped,Chandigarh
+B-25829,CUST1667,Hankerchief,Clothing,7,49.29,345.03,2018-10-25,UPI,Delivered,Chandigarh
+B-25830,CUST1668,Hankerchief,Clothing,6,6.83,40.98,2018-10-26,Cash,Delivered,Simla
+B-25830,CUST1669,Saree,Clothing,2,27.0,54.0,2018-10-26,Debit Card,Shipped,Simla
+B-25830,CUST1670,Skirt,Clothing,8,8.88,71.04,2018-10-26,Credit Card,Delivered,Simla
+B-25830,CUST1671,Accessories,Electronics,2,46.5,93.0,2018-10-26,Credit Card,Delivered,Simla
+B-25830,CUST1672,Phones,Electronics,7,151.86,1063.02,2018-10-26,Debit Card,Delivered,Simla
+B-25830,CUST1673,Phones,Electronics,3,651.33,1953.99,2018-10-26,Credit Card,Delivered,Simla
+B-25831,CUST1674,Saree,Clothing,6,115.5,693.0,2018-10-27,Debit Card,Delivered,Gangtok
+B-25832,CUST1675,Bookcases,Furniture,3,168.0,504.0,2018-10-28,UPI,Delivered,Mumbai
+B-25833,CUST1676,Hankerchief,Clothing,5,12.8,64.0,2018-10-29,Credit Card,Cancelled,Indore
+B-25833,CUST1677,Hankerchief,Clothing,9,4.0,36.0,2018-10-29,UPI,Delivered,Indore
+B-25833,CUST1678,Stole,Clothing,3,15.0,45.0,2018-10-29,UPI,Shipped,Indore
+B-25834,CUST1679,Stole,Clothing,1,16.0,16.0,2018-10-29,Credit Card,Delivered,Hyderabad
+B-25835,CUST1680,Leggings,Clothing,5,10.4,52.0,2018-10-29,UPI,Delivered,Ahmedabad
+B-25835,CUST1681,Leggings,Clothing,2,13.5,27.0,2018-10-29,UPI,Delivered,Ahmedabad
+B-25835,CUST1682,Stole,Clothing,3,51.67,155.01,2018-10-29,Credit Card,Shipped,Ahmedabad
+B-25836,CUST1683,Printers,Electronics,9,144.22,1297.98,2018-10-29,UPI,Cancelled,Pune
+B-25837,CUST1684,Stole,Clothing,5,52.6,263.0,2018-10-29,Debit Card,Cancelled,Mumbai
+B-25838,CUST1685,Hankerchief,Clothing,5,14.0,70.0,2018-10-29,Cash,Shipped,Indore
+B-25838,CUST1686,Hankerchief,Clothing,7,11.57,80.99,2018-10-29,Cash,Shipped,Indore
+B-25838,CUST1687,Printers,Electronics,3,318.33,954.99,2018-10-29,UPI,Delivered,Indore
+B-25838,CUST1688,Stole,Clothing,3,53.67,161.01,2018-10-29,UPI,Delivered,Indore
+B-25839,CUST1689,Saree,Clothing,7,178.57,1249.99,2018-10-30,Cash,Shipped,Kolkata
+B-25840,CUST1690,Bookcases,Furniture,2,123.0,246.0,2018-10-31,Cash,Delivered,Bangalore
+B-25840,CUST1691,Bookcases,Furniture,2,149.0,298.0,2018-10-31,UPI,Cancelled,Bangalore
+B-25840,CUST1692,Saree,Clothing,6,43.67,262.02,2018-10-31,Cash,Cancelled,Bangalore
+B-25841,CUST1693,Skirt,Clothing,2,11.0,22.0,2018-11-01,Credit Card,Delivered,Mumbai
+B-25842,CUST1694,Printers,Electronics,8,192.88,1543.04,2018-11-02,UPI,Shipped,Indore
+B-25843,CUST1695,Skirt,Clothing,6,8.33,49.98,2018-11-03,Debit Card,Cancelled,Mumbai
+B-25843,CUST1696,Accessories,Electronics,3,71.33,213.99,2018-11-03,Cash,Cancelled,Mumbai
+B-25843,CUST1697,Hankerchief,Clothing,5,51.0,255.0,2018-11-03,Cash,Cancelled,Mumbai
+B-25843,CUST1698,Hankerchief,Clothing,3,6.0,18.0,2018-11-03,Credit Card,Delivered,Mumbai
+B-25843,CUST1699,Stole,Clothing,2,22.5,45.0,2018-11-03,Credit Card,Cancelled,Mumbai
+B-25844,CUST1700,Saree,Clothing,2,43.0,86.0,2018-11-03,Credit Card,Shipped,Indore
+B-25845,CUST1701,Phones,Electronics,4,68.5,274.0,2018-11-03,UPI,Delivered,Thiruvananthapuram
+B-25845,CUST1702,Kurti,Clothing,4,20.5,82.0,2018-11-03,Credit Card,Cancelled,Thiruvananthapuram
+B-25845,CUST1703,Printers,Electronics,2,378.5,757.0,2018-11-03,Debit Card,Delivered,Thiruvananthapuram
+B-25845,CUST1704,Stole,Clothing,5,26.4,132.0,2018-11-03,Credit Card,Delivered,Thiruvananthapuram
+B-25846,CUST1705,Leggings,Clothing,7,13.43,94.01,2018-11-03,Debit Card,Cancelled,Chandigarh
+B-25847,CUST1706,Printers,Electronics,2,321.5,643.0,2018-11-03,UPI,Shipped,Chandigarh
+B-25847,CUST1707,Furnishings,Furniture,10,26.4,264.0,2018-11-03,Debit Card,Cancelled,Chandigarh
+B-25848,CUST1708,Furnishings,Furniture,3,49.0,147.0,2018-11-03,Debit Card,Delivered,Simla
+B-25848,CUST1709,Hankerchief,Clothing,2,8.0,16.0,2018-11-03,Debit Card,Shipped,Simla
+B-25848,CUST1710,Electronic Games,Electronics,6,108.0,648.0,2018-11-03,Debit Card,Delivered,Simla
+B-25849,CUST1711,Phones,Electronics,3,112.0,336.0,2018-11-04,UPI,Delivered,Gangtok
+B-25850,CUST1712,T-Shirt,Clothing,3,15.0,45.0,2018-11-05,Debit Card,Delivered,Goa
+B-25850,CUST1713,Hankerchief,Clothing,2,46.5,93.0,2018-11-05,Debit Card,Cancelled,Goa
+B-25850,CUST1714,Leggings,Clothing,5,10.4,52.0,2018-11-05,Credit Card,Shipped,Goa
+B-25850,CUST1715,Stole,Clothing,3,49.33,147.99,2018-11-05,Debit Card,Shipped,Goa
+B-25850,CUST1716,Hankerchief,Clothing,4,6.0,24.0,2018-11-05,Cash,Shipped,Goa
+B-25850,CUST1717,Accessories,Electronics,2,256.5,513.0,2018-11-05,Cash,Cancelled,Goa
+B-25850,CUST1718,Trousers,Clothing,2,58.5,117.0,2018-11-05,Debit Card,Shipped,Goa
+B-25850,CUST1719,Phones,Electronics,11,83.27,915.97,2018-11-05,UPI,Shipped,Goa
+B-25850,CUST1720,Saree,Clothing,4,121.25,485.0,2018-11-05,Credit Card,Shipped,Goa
+B-25851,CUST1721,Hankerchief,Clothing,2,5.0,10.0,2018-11-06,Debit Card,Shipped,Kohima
+B-25851,CUST1722,Printers,Electronics,2,150.0,300.0,2018-11-06,UPI,Delivered,Kohima
+B-25851,CUST1723,T-Shirt,Clothing,2,28.5,57.0,2018-11-06,Cash,Cancelled,Kohima
+B-25851,CUST1724,Saree,Clothing,2,51.5,103.0,2018-11-06,Debit Card,Shipped,Kohima
+B-25851,CUST1725,Bookcases,Furniture,3,112.0,336.0,2018-11-06,Debit Card,Cancelled,Kohima
+B-25851,CUST1726,Hankerchief,Clothing,6,8.83,52.98,2018-11-06,Debit Card,Cancelled,Kohima
+B-25851,CUST1727,T-Shirt,Clothing,5,18.0,90.0,2018-11-06,UPI,Cancelled,Kohima
+B-25851,CUST1728,Saree,Clothing,3,20.67,62.01,2018-11-06,Credit Card,Cancelled,Kohima
+B-25851,CUST1729,Kurti,Clothing,5,27.0,135.0,2018-11-06,Credit Card,Delivered,Kohima
+B-25851,CUST1730,T-Shirt,Clothing,9,26.33,236.97,2018-11-06,Cash,Delivered,Kohima
+B-25852,CUST1731,Printers,Electronics,1,320.0,320.0,2018-11-07,Cash,Delivered,Hyderabad
+B-25852,CUST1732,Hankerchief,Clothing,2,12.0,24.0,2018-11-07,Cash,Delivered,Hyderabad
+B-25852,CUST1733,Hankerchief,Clothing,4,11.25,45.0,2018-11-07,UPI,Shipped,Hyderabad
+B-25852,CUST1734,Stole,Clothing,2,48.5,97.0,2018-11-07,Cash,Cancelled,Hyderabad
+B-25852,CUST1735,Stole,Clothing,1,50.0,50.0,2018-11-07,Credit Card,Delivered,Hyderabad
+B-25852,CUST1736,Tables,Furniture,4,217.25,869.0,2018-11-07,Cash,Delivered,Hyderabad
+B-25852,CUST1737,Kurti,Clothing,5,21.0,105.0,2018-11-07,UPI,Delivered,Hyderabad
+B-25853,CUST1738,Skirt,Clothing,6,6.5,39.0,2018-11-08,UPI,Cancelled,Ahmedabad
+B-25853,CUST1739,Hankerchief,Clothing,3,10.0,30.0,2018-11-08,Credit Card,Delivered,Ahmedabad
+B-25853,CUST1740,Hankerchief,Clothing,2,13.0,26.0,2018-11-08,UPI,Cancelled,Ahmedabad
+B-25853,CUST1741,Saree,Clothing,2,9.5,19.0,2018-11-08,Cash,Shipped,Ahmedabad
+B-25853,CUST1742,Printers,Electronics,3,193.0,579.0,2018-11-08,Debit Card,Delivered,Ahmedabad
+B-25853,CUST1743,Chairs,Furniture,5,418.6,2093.0,2018-11-08,Cash,Shipped,Ahmedabad
+B-25853,CUST1744,Furnishings,Furniture,4,23.75,95.0,2018-11-08,UPI,Cancelled,Ahmedabad
+B-25853,CUST1745,Saree,Clothing,3,42.67,128.01,2018-11-08,Credit Card,Shipped,Ahmedabad
+B-25853,CUST1746,Stole,Clothing,4,49.75,199.0,2018-11-08,Credit Card,Shipped,Ahmedabad
+B-25854,CUST1747,Stole,Clothing,6,24.83,148.98,2018-11-08,Credit Card,Shipped,Pune
+B-25854,CUST1748,Hankerchief,Clothing,9,48.44,435.96,2018-11-08,Cash,Delivered,Pune
+B-25854,CUST1749,Hankerchief,Clothing,3,25.33,75.99,2018-11-08,Credit Card,Cancelled,Pune
+B-25854,CUST1750,Stole,Clothing,4,22.0,88.0,2018-11-08,UPI,Cancelled,Pune
+B-25854,CUST1751,Furnishings,Furniture,7,48.86,342.02,2018-11-08,Cash,Delivered,Pune
+B-25854,CUST1752,Hankerchief,Clothing,3,13.33,39.99,2018-11-08,UPI,Shipped,Pune
+B-25854,CUST1753,Saree,Clothing,3,17.67,53.01,2018-11-08,UPI,Shipped,Pune
+B-25854,CUST1754,Saree,Clothing,2,190.5,381.0,2018-11-08,Credit Card,Cancelled,Pune
+B-25855,CUST1755,Printers,Electronics,4,207.25,829.0,2018-11-08,Cash,Cancelled,Bhopal
+B-25855,CUST1756,Electronic Games,Electronics,2,221.0,442.0,2018-11-08,UPI,Cancelled,Bhopal
+B-25855,CUST1757,Hankerchief,Clothing,3,30.0,90.0,2018-11-08,Debit Card,Cancelled,Bhopal
+B-25855,CUST1758,Hankerchief,Clothing,2,49.0,98.0,2018-11-08,Debit Card,Shipped,Bhopal
+B-25855,CUST1759,Hankerchief,Clothing,2,30.5,61.0,2018-11-08,Debit Card,Shipped,Bhopal
+B-25855,CUST1760,Saree,Clothing,8,128.38,1027.04,2018-11-08,Credit Card,Shipped,Bhopal
+B-25855,CUST1761,Printers,Electronics,5,263.8,1319.0,2018-11-08,Debit Card,Cancelled,Bhopal
+B-25855,CUST1762,Bookcases,Furniture,1,197.0,197.0,2018-11-08,Credit Card,Cancelled,Bhopal
+B-25855,CUST1763,Furnishings,Furniture,5,110.0,550.0,2018-11-08,Cash,Shipped,Bhopal
+B-25856,CUST1764,Stole,Clothing,3,24.67,74.01,2018-11-10,UPI,Cancelled,Mumbai
+B-25856,CUST1765,Skirt,Clothing,2,5.0,10.0,2018-11-10,Credit Card,Shipped,Mumbai
+B-25856,CUST1766,Saree,Clothing,5,137.8,689.0,2018-11-10,Debit Card,Cancelled,Mumbai
+B-25856,CUST1767,Saree,Clothing,2,128.5,257.0,2018-11-10,Debit Card,Delivered,Mumbai
+B-25856,CUST1768,Saree,Clothing,1,48.0,48.0,2018-11-10,Debit Card,Shipped,Mumbai
+B-25857,CUST1769,Accessories,Electronics,8,40.5,324.0,2018-11-10,UPI,Shipped,Indore
+B-25857,CUST1770,Bookcases,Furniture,4,149.5,598.0,2018-11-10,Debit Card,Delivered,Indore
+B-25857,CUST1771,Furnishings,Furniture,2,113.5,227.0,2018-11-10,Debit Card,Cancelled,Indore
+B-25858,CUST1772,Hankerchief,Clothing,3,7.33,21.99,2018-11-13,Cash,Delivered,Mumbai
+B-25858,CUST1773,Skirt,Clothing,4,7.25,29.0,2018-11-13,Cash,Shipped,Mumbai
+B-25858,CUST1774,Skirt,Clothing,2,13.5,27.0,2018-11-13,Cash,Delivered,Mumbai
+B-25858,CUST1775,Shirt,Clothing,2,41.0,82.0,2018-11-13,Debit Card,Delivered,Mumbai
+B-25858,CUST1776,Accessories,Electronics,7,42.0,294.0,2018-11-13,Credit Card,Cancelled,Mumbai
+B-25858,CUST1777,Saree,Clothing,1,16.0,16.0,2018-11-13,Cash,Delivered,Mumbai
+B-25858,CUST1778,Saree,Clothing,2,122.5,245.0,2018-11-13,Cash,Delivered,Mumbai
+B-25858,CUST1779,Bookcases,Furniture,2,111.5,223.0,2018-11-13,Cash,Cancelled,Mumbai
+B-25858,CUST1780,Electronic Games,Electronics,11,223.36,2456.96,2018-11-13,Cash,Delivered,Mumbai
+B-25859,CUST1781,Bookcases,Furniture,2,362.0,724.0,2018-11-14,Debit Card,Cancelled,Indore
+B-25860,CUST1782,Kurti,Clothing,3,37.33,111.99,2018-11-15,Cash,Shipped,Chennai
+B-25861,CUST1783,Saree,Clothing,3,42.67,128.01,2018-11-15,Cash,Delivered,Lucknow
+B-25861,CUST1784,Stole,Clothing,2,25.0,50.0,2018-11-15,Credit Card,Shipped,Lucknow
+B-25861,CUST1785,Hankerchief,Clothing,5,12.4,62.0,2018-11-15,UPI,Shipped,Lucknow
+B-25861,CUST1786,Hankerchief,Clothing,3,14.67,44.01,2018-11-15,Cash,Cancelled,Lucknow
+B-25861,CUST1787,Hankerchief,Clothing,2,28.0,56.0,2018-11-15,Cash,Delivered,Lucknow
+B-25861,CUST1788,Electronic Games,Electronics,3,72.0,216.0,2018-11-15,Credit Card,Delivered,Lucknow
+B-25862,CUST1789,Bookcases,Furniture,5,412.2,2061.0,2018-11-15,Debit Card,Delivered,Patna
+B-25862,CUST1790,Stole,Clothing,4,30.25,121.0,2018-11-15,Credit Card,Delivered,Patna
+B-25862,CUST1791,Stole,Clothing,3,26.67,80.01,2018-11-15,UPI,Delivered,Patna
+B-25863,CUST1792,Stole,Clothing,7,27.0,189.0,2018-11-15,Debit Card,Cancelled,Thiruvananthapuram
+B-25864,CUST1793,Stole,Clothing,4,25.0,100.0,2018-11-15,Credit Card,Shipped,Mumbai
+B-25864,CUST1794,Hankerchief,Clothing,1,17.0,17.0,2018-11-15,UPI,Delivered,Mumbai
+B-25864,CUST1795,Leggings,Clothing,2,11.0,22.0,2018-11-15,UPI,Delivered,Mumbai
+B-25864,CUST1796,Hankerchief,Clothing,2,13.5,27.0,2018-11-15,Cash,Delivered,Mumbai
+B-25865,CUST1797,Saree,Clothing,3,28.33,84.99,2018-11-15,Cash,Delivered,Indore
+B-25866,CUST1798,Stole,Clothing,2,25.5,51.0,2018-11-16,Cash,Shipped,Simla
+B-25867,CUST1799,Stole,Clothing,3,10.33,30.99,2018-11-17,Credit Card,Cancelled,Gangtok
+B-25867,CUST1800,Kurti,Clothing,6,40.0,240.0,2018-11-17,UPI,Cancelled,Gangtok
+B-25867,CUST1801,Shirt,Clothing,4,40.75,163.0,2018-11-17,Credit Card,Delivered,Gangtok
+B-25868,CUST1802,Accessories,Electronics,2,85.0,170.0,2018-11-18,UPI,Delivered,Goa
+B-25868,CUST1803,Phones,Electronics,1,62.0,62.0,2018-11-18,Debit Card,Cancelled,Goa
+B-25868,CUST1804,Tables,Furniture,2,559.0,1118.0,2018-11-18,UPI,Shipped,Goa
+B-25869,CUST1805,Saree,Clothing,3,28.67,86.01,2018-11-19,Debit Card,Shipped,Kohima
+B-25870,CUST1806,Kurti,Clothing,1,10.0,10.0,2018-11-20,Credit Card,Shipped,Hyderabad
+B-25870,CUST1807,Saree,Clothing,7,120.71,844.97,2018-11-20,Cash,Shipped,Hyderabad
+B-25870,CUST1808,Furnishings,Furniture,3,19.0,57.0,2018-11-20,Cash,Delivered,Hyderabad
+B-25870,CUST1809,Hankerchief,Clothing,9,52.56,473.04,2018-11-20,UPI,Cancelled,Hyderabad
+B-25871,CUST1810,Hankerchief,Clothing,4,29.5,118.0,2018-11-21,Credit Card,Delivered,Surat
+B-25872,CUST1811,Shirt,Clothing,2,28.5,57.0,2018-11-22,UPI,Cancelled,Mumbai
+B-25873,CUST1812,Stole,Clothing,3,22.0,66.0,2018-11-23,UPI,Cancelled,Indore
+B-25873,CUST1813,Electronic Games,Electronics,3,122.33,366.99,2018-11-23,UPI,Cancelled,Indore
+B-25873,CUST1814,Hankerchief,Clothing,1,7.0,7.0,2018-11-23,Cash,Cancelled,Indore
+B-25873,CUST1815,Phones,Electronics,2,637.5,1275.0,2018-11-23,UPI,Delivered,Indore
+B-25873,CUST1816,Kurti,Clothing,2,21.0,42.0,2018-11-23,Cash,Delivered,Indore
+B-25874,CUST1817,T-Shirt,Clothing,5,24.8,124.0,2018-11-24,UPI,Delivered,Udaipur
+B-25875,CUST1818,Saree,Clothing,2,124.0,248.0,2018-11-24,Credit Card,Delivered,Allahabad
+B-25876,CUST1819,Trousers,Clothing,4,70.5,282.0,2018-11-24,Debit Card,Delivered,Amritsar
+B-25877,CUST1820,Trousers,Clothing,2,568.5,1137.0,2018-11-24,Debit Card,Cancelled,Surat
+B-25877,CUST1821,Chairs,Furniture,5,53.8,269.0,2018-11-24,Credit Card,Delivered,Surat
+B-25877,CUST1822,Skirt,Clothing,2,12.0,24.0,2018-11-24,Credit Card,Cancelled,Surat
+B-25878,CUST1823,Furnishings,Furniture,3,55.0,165.0,2018-11-24,Debit Card,Shipped,Mumbai
+B-25878,CUST1824,Leggings,Clothing,4,11.5,46.0,2018-11-24,Cash,Shipped,Mumbai
+B-25878,CUST1825,T-Shirt,Clothing,3,28.0,84.0,2018-11-24,Credit Card,Cancelled,Mumbai
+B-25878,CUST1826,Stole,Clothing,5,28.0,140.0,2018-11-24,UPI,Delivered,Mumbai
+B-25878,CUST1827,Bookcases,Furniture,5,148.2,741.0,2018-11-24,UPI,Delivered,Mumbai
+B-25878,CUST1828,Chairs,Furniture,6,119.83,718.98,2018-11-24,Credit Card,Delivered,Mumbai
+B-25879,CUST1829,Kurti,Clothing,2,28.5,57.0,2018-11-24,Cash,Shipped,Indore
+B-25880,CUST1830,Stole,Clothing,2,54.0,108.0,2018-11-24,UPI,Shipped,Udaipur
+B-25881,CUST1831,Hankerchief,Clothing,3,12.33,36.99,2018-11-25,Credit Card,Cancelled,Allahabad
+B-25881,CUST1832,Leggings,Clothing,2,13.0,26.0,2018-11-25,Credit Card,Cancelled,Allahabad
+B-25881,CUST1833,Electronic Games,Electronics,6,225.17,1351.02,2018-11-25,Debit Card,Cancelled,Allahabad
+B-25881,CUST1834,Trousers,Clothing,4,561.0,2244.0,2018-11-25,Cash,Delivered,Allahabad
+B-25881,CUST1835,Leggings,Clothing,3,12.0,36.0,2018-11-25,Credit Card,Shipped,Allahabad
+B-25881,CUST1836,Chairs,Furniture,5,423.0,2115.0,2018-11-25,UPI,Delivered,Allahabad
+B-25882,CUST1837,Stole,Clothing,4,30.25,121.0,2018-11-26,Credit Card,Shipped,Amritsar
+B-25883,CUST1838,Hankerchief,Clothing,5,29.2,146.0,2018-11-27,Cash,Delivered,Surat
+B-25883,CUST1839,Leggings,Clothing,8,13.12,104.96,2018-11-27,Cash,Shipped,Surat
+B-25883,CUST1840,Furnishings,Furniture,3,42.33,126.99,2018-11-27,Cash,Cancelled,Surat
+B-25883,CUST1841,Hankerchief,Clothing,4,4.0,16.0,2018-11-27,Cash,Delivered,Surat
+B-25883,CUST1842,Leggings,Clothing,2,5.0,10.0,2018-11-27,UPI,Delivered,Surat
+B-25884,CUST1843,Hankerchief,Clothing,4,6.0,24.0,2018-11-28,Debit Card,Cancelled,Mumbai
+B-25885,CUST1844,Shirt,Clothing,2,47.0,94.0,2018-11-28,Credit Card,Delivered,Indore
+B-25885,CUST1845,Bookcases,Furniture,2,197.0,394.0,2018-11-28,Cash,Delivered,Indore
+B-25885,CUST1846,Chairs,Furniture,2,367.0,734.0,2018-11-28,Debit Card,Shipped,Indore
+B-25885,CUST1847,Stole,Clothing,7,49.86,349.02,2018-11-28,Cash,Delivered,Indore
+B-25886,CUST1848,Stole,Clothing,2,44.5,89.0,2018-11-28,Cash,Cancelled,Udaipur
+B-25886,CUST1849,Phones,Electronics,4,125.5,502.0,2018-11-28,Credit Card,Cancelled,Udaipur
+B-25886,CUST1850,T-Shirt,Clothing,4,15.75,63.0,2018-11-28,Cash,Cancelled,Udaipur
+B-25886,CUST1851,Shirt,Clothing,3,35.67,107.01,2018-11-28,UPI,Delivered,Udaipur
+B-25887,CUST1852,Shirt,Clothing,6,13.83,82.98,2018-12-01,Cash,Shipped,Allahabad
+B-25887,CUST1853,Printers,Electronics,6,354.17,2125.02,2018-12-01,Cash,Delivered,Allahabad
+B-25888,CUST1854,Hankerchief,Clothing,3,6.0,18.0,2018-12-02,Cash,Shipped,Amritsar
+B-25888,CUST1855,Phones,Electronics,3,74.33,222.99,2018-12-02,Debit Card,Delivered,Amritsar
+B-25888,CUST1856,Electronic Games,Electronics,3,215.33,645.99,2018-12-02,UPI,Delivered,Amritsar
+B-25889,CUST1857,Kurti,Clothing,1,31.0,31.0,2018-12-03,UPI,Cancelled,Surat
+B-25889,CUST1858,Kurti,Clothing,7,17.0,119.0,2018-12-03,UPI,Shipped,Surat
+B-25889,CUST1859,T-Shirt,Clothing,4,28.5,114.0,2018-12-03,Credit Card,Cancelled,Surat
+B-25890,CUST1860,Saree,Clothing,9,51.67,465.03,2018-12-04,Credit Card,Delivered,Mumbai
+B-25891,CUST1861,Hankerchief,Clothing,2,12.5,25.0,2018-12-04,Credit Card,Shipped,Indore
+B-25891,CUST1862,Hankerchief,Clothing,7,13.86,97.02,2018-12-04,Credit Card,Shipped,Indore
+B-25891,CUST1863,Stole,Clothing,4,30.25,121.0,2018-12-04,Cash,Cancelled,Indore
+B-25892,CUST1864,Shirt,Clothing,3,46.33,138.99,2018-12-04,Credit Card,Delivered,Udaipur
+B-25893,CUST1865,Stole,Clothing,7,50.71,354.97,2018-12-04,Debit Card,Cancelled,Allahabad
+B-25893,CUST1866,Kurti,Clothing,3,20.33,60.99,2018-12-04,Cash,Cancelled,Allahabad
+B-25893,CUST1867,Saree,Clothing,3,49.67,149.01,2018-12-04,Debit Card,Shipped,Allahabad
+B-25893,CUST1868,Accessories,Electronics,6,114.67,688.02,2018-12-04,Debit Card,Cancelled,Allahabad
+B-25893,CUST1869,Printers,Electronics,3,124.0,372.0,2018-12-04,UPI,Shipped,Allahabad
+B-25893,CUST1870,Shirt,Clothing,7,31.86,223.02,2018-12-04,Debit Card,Delivered,Allahabad
+B-25893,CUST1871,Stole,Clothing,3,27.67,83.01,2018-12-04,Credit Card,Delivered,Allahabad
+B-25894,CUST1872,Bookcases,Furniture,3,415.33,1245.99,2018-12-04,Debit Card,Delivered,Amritsar
+B-25895,CUST1873,Bookcases,Furniture,2,194.0,388.0,2018-12-04,UPI,Shipped,Surat
+B-25896,CUST1874,Skirt,Clothing,3,10.33,30.99,2018-12-05,Credit Card,Cancelled,Mumbai
+B-25896,CUST1875,Kurti,Clothing,2,21.0,42.0,2018-12-05,UPI,Delivered,Mumbai
+B-25896,CUST1876,T-Shirt,Clothing,8,23.75,190.0,2018-12-05,UPI,Cancelled,Mumbai
+B-25896,CUST1877,Hankerchief,Clothing,2,51.5,103.0,2018-12-05,Debit Card,Shipped,Mumbai
+B-25896,CUST1878,Kurti,Clothing,6,47.83,286.98,2018-12-05,Debit Card,Cancelled,Mumbai
+B-25896,CUST1879,Skirt,Clothing,2,11.5,23.0,2018-12-05,Debit Card,Delivered,Mumbai
+B-25896,CUST1880,Furnishings,Furniture,2,39.5,79.0,2018-12-05,Debit Card,Cancelled,Mumbai
+B-25897,CUST1881,Stole,Clothing,3,14.33,42.99,2018-12-06,Debit Card,Cancelled,Indore
+B-25897,CUST1882,Hankerchief,Clothing,3,11.0,33.0,2018-12-06,Credit Card,Shipped,Indore
+B-25897,CUST1883,Hankerchief,Clothing,5,4.8,24.0,2018-12-06,Debit Card,Cancelled,Indore
+B-25897,CUST1884,Electronic Games,Electronics,6,122.33,733.98,2018-12-06,Cash,Shipped,Indore
+B-25898,CUST1885,Leggings,Clothing,3,11.0,33.0,2018-12-07,Debit Card,Delivered,Udaipur
+B-25898,CUST1886,Saree,Clothing,4,124.75,499.0,2018-12-07,Debit Card,Shipped,Udaipur
+B-25898,CUST1887,Stole,Clothing,3,49.0,147.0,2018-12-07,Debit Card,Cancelled,Udaipur
+B-25898,CUST1888,T-Shirt,Clothing,3,17.67,53.01,2018-12-07,Cash,Shipped,Udaipur
+B-25898,CUST1889,Electronic Games,Electronics,2,85.5,171.0,2018-12-07,Debit Card,Cancelled,Udaipur
+B-25898,CUST1890,Tables,Furniture,3,305.0,915.0,2018-12-07,Cash,Shipped,Udaipur
+B-25898,CUST1891,Shirt,Clothing,4,47.75,191.0,2018-12-07,Credit Card,Cancelled,Udaipur
+B-25898,CUST1892,Tables,Furniture,2,428.5,857.0,2018-12-07,Debit Card,Shipped,Udaipur
+B-25899,CUST1893,Leggings,Clothing,2,11.0,22.0,2018-12-08,UPI,Shipped,Allahabad
+B-25899,CUST1894,Skirt,Clothing,4,7.0,28.0,2018-12-08,Cash,Cancelled,Allahabad
+B-25899,CUST1895,Saree,Clothing,1,43.0,43.0,2018-12-08,UPI,Cancelled,Allahabad
+B-25899,CUST1896,Chairs,Furniture,2,423.0,846.0,2018-12-08,UPI,Shipped,Allahabad
+B-25900,CUST1897,Leggings,Clothing,1,15.0,15.0,2018-12-09,Credit Card,Delivered,Amritsar
+B-25900,CUST1898,T-Shirt,Clothing,5,28.0,140.0,2018-12-09,Debit Card,Cancelled,Amritsar
+B-25900,CUST1899,Phones,Electronics,2,105.0,210.0,2018-12-09,UPI,Shipped,Amritsar
+B-25901,CUST1900,Hankerchief,Clothing,3,52.67,158.01,2018-12-10,Credit Card,Shipped,Surat
+B-25901,CUST1901,T-Shirt,Clothing,2,45.0,90.0,2018-12-10,Credit Card,Delivered,Surat
+B-25901,CUST1902,Furnishings,Furniture,3,53.0,159.0,2018-12-10,Debit Card,Shipped,Surat
+B-25901,CUST1903,Hankerchief,Clothing,2,30.5,61.0,2018-12-10,Credit Card,Delivered,Surat
+B-25902,CUST1904,Saree,Clothing,7,11.29,79.03,2018-12-10,Credit Card,Cancelled,Mumbai
+B-25902,CUST1905,Bookcases,Furniture,2,134.0,268.0,2018-12-10,Cash,Cancelled,Mumbai
+B-25902,CUST1906,Accessories,Electronics,7,114.57,801.99,2018-12-10,UPI,Delivered,Mumbai
+B-25902,CUST1907,Trousers,Clothing,3,566.67,1700.01,2018-12-10,Credit Card,Shipped,Mumbai
+B-25902,CUST1908,Accessories,Electronics,4,38.5,154.0,2018-12-10,Credit Card,Delivered,Mumbai
+B-25903,CUST1909,Accessories,Electronics,8,56.88,455.04,2018-12-10,Debit Card,Shipped,Indore
+B-25903,CUST1910,Hankerchief,Clothing,2,9.5,19.0,2018-12-10,UPI,Delivered,Indore
+B-25903,CUST1911,Leggings,Clothing,3,8.33,24.99,2018-12-10,Debit Card,Delivered,Indore
+B-25903,CUST1912,Hankerchief,Clothing,3,12.33,36.99,2018-12-10,Credit Card,Cancelled,Indore
+B-25903,CUST1913,Furnishings,Furniture,2,30.0,60.0,2018-12-10,Cash,Delivered,Indore
+B-25903,CUST1914,Hankerchief,Clothing,4,51.0,204.0,2018-12-10,Debit Card,Delivered,Indore
+B-25903,CUST1915,Shirt,Clothing,2,37.0,74.0,2018-12-10,Debit Card,Delivered,Indore
+B-25903,CUST1916,Phones,Electronics,2,168.0,336.0,2018-12-10,Credit Card,Delivered,Indore
+B-25904,CUST1917,Bookcases,Furniture,2,435.5,871.0,2018-12-10,Credit Card,Cancelled,Delhi
+B-25904,CUST1918,Chairs,Furniture,2,41.5,83.0,2018-12-10,Cash,Cancelled,Delhi
+B-25905,CUST1919,Stole,Clothing,6,25.33,151.98,2018-12-11,Debit Card,Shipped,Delhi
+B-25906,CUST1920,Stole,Clothing,3,26.0,78.0,2018-12-11,Cash,Shipped,Delhi
+B-25907,CUST1921,Hankerchief,Clothing,5,6.0,30.0,2018-12-11,Credit Card,Cancelled,Bhopal
+B-25908,CUST1922,Kurti,Clothing,5,35.8,179.0,2018-12-12,Cash,Shipped,Delhi
+B-25909,CUST1923,Saree,Clothing,3,56.0,168.0,2018-12-13,UPI,Delivered,Delhi
+B-25909,CUST1924,Accessories,Electronics,3,36.0,108.0,2018-12-13,Credit Card,Cancelled,Delhi
+B-25909,CUST1925,Phones,Electronics,3,540.67,1622.01,2018-12-13,UPI,Delivered,Delhi
+B-25909,CUST1926,Phones,Electronics,5,64.6,323.0,2018-12-13,Cash,Delivered,Delhi
+B-25909,CUST1927,Skirt,Clothing,2,6.0,12.0,2018-12-13,Credit Card,Delivered,Delhi
+B-25910,CUST1928,Shirt,Clothing,5,25.0,125.0,2018-12-14,Credit Card,Delivered,Delhi
+B-25910,CUST1929,Trousers,Clothing,7,97.86,685.02,2018-12-14,Credit Card,Delivered,Delhi
+B-25910,CUST1930,Electronic Games,Electronics,5,170.0,850.0,2018-12-14,Credit Card,Shipped,Delhi
+B-25910,CUST1931,Tables,Furniture,5,324.4,1622.0,2018-12-14,Debit Card,Shipped,Delhi
+B-25910,CUST1932,Hankerchief,Clothing,5,51.8,259.0,2018-12-14,Credit Card,Cancelled,Delhi
+B-25910,CUST1933,Shirt,Clothing,2,16.5,33.0,2018-12-14,Cash,Cancelled,Delhi
+B-25911,CUST1934,Kurti,Clothing,1,40.0,40.0,2018-12-15,Debit Card,Shipped,Bhopal
+B-25912,CUST1935,T-Shirt,Clothing,6,17.0,102.0,2018-12-16,Cash,Cancelled,Delhi
+B-25913,CUST1936,Stole,Clothing,7,14.71,102.97,2018-12-17,Debit Card,Shipped,Delhi
+B-25914,CUST1937,Chairs,Furniture,3,153.33,459.99,2018-12-18,Debit Card,Shipped,Delhi
+B-25914,CUST1938,Stole,Clothing,3,41.67,125.01,2018-12-18,Debit Card,Delivered,Delhi
+B-25915,CUST1939,Electronic Games,Electronics,1,277.0,277.0,2018-12-19,UPI,Cancelled,Amritsar
+B-25916,CUST1940,Skirt,Clothing,9,8.89,80.01,2018-12-20,UPI,Cancelled,Surat
+B-25917,CUST1941,T-Shirt,Clothing,2,50.0,100.0,2018-12-21,Debit Card,Cancelled,Mumbai
+B-25918,CUST1942,Furnishings,Furniture,5,48.8,244.0,2018-12-22,UPI,Delivered,Indore
+B-25919,CUST1943,T-Shirt,Clothing,1,28.0,28.0,2018-12-23,UPI,Shipped,Udaipur
+B-25919,CUST1944,Stole,Clothing,7,15.71,109.97,2018-12-23,UPI,Shipped,Udaipur
+B-25919,CUST1945,Printers,Electronics,2,318.0,636.0,2018-12-23,Debit Card,Cancelled,Udaipur
+B-25919,CUST1946,Electronic Games,Electronics,6,266.5,1599.0,2018-12-23,Cash,Shipped,Udaipur
+B-25919,CUST1947,Phones,Electronics,7,139.57,976.99,2018-12-23,UPI,Shipped,Udaipur
+B-25920,CUST1948,T-Shirt,Clothing,2,50.0,100.0,2018-12-24,Debit Card,Delivered,Allahabad
+B-25921,CUST1949,T-Shirt,Clothing,5,34.0,170.0,2018-12-25,UPI,Shipped,Amritsar
+B-25921,CUST1950,Accessories,Electronics,2,42.0,84.0,2018-12-25,Credit Card,Shipped,Amritsar
+B-25921,CUST1951,Accessories,Electronics,5,14.2,71.0,2018-12-25,Debit Card,Delivered,Amritsar
+B-25922,CUST1952,Stole,Clothing,2,26.0,52.0,2018-12-26,Credit Card,Delivered,Surat
+B-25923,CUST1953,Accessories,Electronics,3,75.33,225.99,2018-12-27,Cash,Cancelled,Mumbai
+B-25923,CUST1954,Printers,Electronics,3,161.33,483.99,2018-12-27,UPI,Shipped,Mumbai
+B-25923,CUST1955,Trousers,Clothing,1,253.0,253.0,2018-12-27,Credit Card,Cancelled,Mumbai
+B-25923,CUST1956,Phones,Electronics,6,645.5,3873.0,2018-12-27,Cash,Shipped,Mumbai
+B-25924,CUST1957,Chairs,Furniture,2,74.0,148.0,2018-12-28,UPI,Shipped,Bangalore
+B-25925,CUST1958,Stole,Clothing,1,27.0,27.0,2018-12-29,Cash,Delivered,Mumbai
+B-25925,CUST1959,Electronic Games,Electronics,3,104.67,314.01,2018-12-29,Debit Card,Delivered,Mumbai
+B-25925,CUST1960,Chairs,Furniture,3,409.33,1227.99,2018-12-29,Credit Card,Cancelled,Mumbai
+B-25926,CUST1961,Leggings,Clothing,5,11.4,57.0,2018-12-30,Debit Card,Cancelled,Indore
+B-25927,CUST1962,Electronic Games,Electronics,4,50.0,200.0,2018-12-31,Debit Card,Cancelled,Lucknow
+B-25928,CUST1963,Furnishings,Furniture,1,25.0,25.0,2019-01-01,Credit Card,Cancelled,Patna
+B-25928,CUST1964,Accessories,Electronics,3,40.67,122.01,2019-01-01,Cash,Shipped,Patna
+B-25929,CUST1965,Bookcases,Furniture,3,436.0,1308.0,2019-01-02,Credit Card,Shipped,Thiruvananthapuram
+B-25929,CUST1966,Chairs,Furniture,3,72.0,216.0,2019-01-02,UPI,Delivered,Thiruvananthapuram
+B-25929,CUST1967,Chairs,Furniture,3,51.33,153.99,2019-01-02,Cash,Delivered,Thiruvananthapuram
+B-25930,CUST1968,T-Shirt,Clothing,3,13.33,39.99,2019-01-03,Debit Card,Delivered,Chandigarh
+B-25930,CUST1969,Electronic Games,Electronics,5,70.2,351.0,2019-01-03,UPI,Cancelled,Chandigarh
+B-25930,CUST1970,Bookcases,Furniture,4,148.75,595.0,2019-01-03,Credit Card,Shipped,Chandigarh
+B-25930,CUST1971,Hankerchief,Clothing,5,30.2,151.0,2019-01-03,Debit Card,Cancelled,Chandigarh
+B-25930,CUST1972,Hankerchief,Clothing,2,29.0,58.0,2019-01-03,Credit Card,Shipped,Chandigarh
+B-25930,CUST1973,T-Shirt,Clothing,9,22.44,201.96,2019-01-03,UPI,Delivered,Chandigarh
+B-25931,CUST1974,Chairs,Furniture,3,24.33,72.99,2019-01-04,Cash,Cancelled,Mumbai
+B-25932,CUST1975,Furnishings,Furniture,4,17.75,71.0,2019-01-04,Cash,Cancelled,Indore
+B-25933,CUST1976,Stole,Clothing,3,27.0,81.0,2019-01-04,Credit Card,Shipped,Mumbai
+B-25933,CUST1977,Saree,Clothing,6,68.67,412.02,2019-01-04,UPI,Cancelled,Mumbai
+B-25933,CUST1978,Saree,Clothing,2,103.5,207.0,2019-01-04,UPI,Shipped,Mumbai
+B-25934,CUST1979,Saree,Clothing,6,17.5,105.0,2019-01-04,Credit Card,Delivered,Indore
+B-25935,CUST1980,Chairs,Furniture,3,54.0,162.0,2019-01-04,UPI,Shipped,Kohima
+B-25935,CUST1981,Hankerchief,Clothing,3,50.0,150.0,2019-01-04,Cash,Shipped,Kohima
+B-25935,CUST1982,Chairs,Furniture,4,414.25,1657.0,2019-01-04,UPI,Delivered,Kohima
+B-25936,CUST1983,Saree,Clothing,4,15.25,61.0,2019-01-05,Cash,Cancelled,Chandigarh
+B-25937,CUST1984,Bookcases,Furniture,3,367.0,1101.0,2019-01-05,Credit Card,Delivered,Chandigarh
+B-25938,CUST1985,Furnishings,Furniture,2,30.5,61.0,2019-01-05,Cash,Shipped,Simla
+B-25938,CUST1986,Stole,Clothing,3,19.67,59.01,2019-01-05,Debit Card,Shipped,Simla
+B-25939,CUST1987,Accessories,Electronics,2,30.5,61.0,2019-01-05,Cash,Cancelled,Gangtok
+B-25939,CUST1988,Accessories,Electronics,3,45.33,135.99,2019-01-05,Cash,Delivered,Gangtok
+B-25939,CUST1989,Electronic Games,Electronics,4,117.25,469.0,2019-01-05,Credit Card,Cancelled,Gangtok
+B-25940,CUST1990,Stole,Clothing,2,27.5,55.0,2019-01-06,Debit Card,Delivered,Goa
+B-25940,CUST1991,Hankerchief,Clothing,2,6.5,13.0,2019-01-06,UPI,Cancelled,Goa
+B-25940,CUST1992,Leggings,Clothing,4,11.5,46.0,2019-01-06,Cash,Shipped,Goa
+B-25941,CUST1993,Shirt,Clothing,4,44.25,177.0,2019-01-07,Cash,Shipped,Kohima
+B-25942,CUST1994,Printers,Electronics,2,323.0,646.0,2019-01-08,UPI,Cancelled,Hyderabad
+B-25943,CUST1995,Stole,Clothing,4,12.0,48.0,2019-01-09,Cash,Cancelled,Ahmedabad
+B-25943,CUST1996,Hankerchief,Clothing,4,6.5,26.0,2019-01-09,Cash,Delivered,Ahmedabad
+B-25943,CUST1997,Saree,Clothing,3,49.67,149.01,2019-01-09,UPI,Delivered,Ahmedabad
+B-25943,CUST1998,Accessories,Electronics,6,257.83,1546.98,2019-01-09,Debit Card,Delivered,Ahmedabad
+B-25943,CUST1999,Hankerchief,Clothing,5,27.4,137.0,2019-01-09,Credit Card,Cancelled,Ahmedabad
+B-25944,CUST2000,Saree,Clothing,3,56.33,168.99,2019-01-10,UPI,Shipped,Pune
+B-25945,CUST2001,Bookcases,Furniture,2,122.5,245.0,2019-01-11,Cash,Shipped,Indore
+B-25945,CUST2002,Saree,Clothing,3,20.0,60.0,2019-01-11,Credit Card,Cancelled,Indore
+B-25945,CUST2003,Shirt,Clothing,2,31.5,63.0,2019-01-11,Credit Card,Delivered,Indore
+B-25945,CUST2004,Electronic Games,Electronics,3,255.0,765.0,2019-01-11,Cash,Delivered,Indore
+B-25946,CUST2005,Phones,Electronics,2,73.0,146.0,2019-01-12,UPI,Delivered,Hyderabad
+B-25947,CUST2006,Hankerchief,Clothing,6,48.33,289.98,2019-01-13,UPI,Cancelled,Ahmedabad
+B-25947,CUST2007,Accessories,Electronics,2,103.5,207.0,2019-01-13,UPI,Cancelled,Ahmedabad
+B-25948,CUST2008,Furnishings,Furniture,3,50.67,152.01,2019-01-13,UPI,Shipped,Pune
+B-25949,CUST2009,Hankerchief,Clothing,3,8.0,24.0,2019-01-13,Credit Card,Cancelled,Mumbai
+B-25949,CUST2010,Trousers,Clothing,2,70.0,140.0,2019-01-13,UPI,Shipped,Mumbai
+B-25949,CUST2011,Hankerchief,Clothing,3,50.33,150.99,2019-01-13,UPI,Delivered,Mumbai
+B-25950,CUST2012,Leggings,Clothing,1,13.0,13.0,2019-01-13,Debit Card,Shipped,Indore
+B-25950,CUST2013,Stole,Clothing,2,27.0,54.0,2019-01-13,Credit Card,Shipped,Indore
+B-25950,CUST2014,Printers,Electronics,2,322.0,644.0,2019-01-13,Credit Card,Shipped,Indore
+B-25950,CUST2015,Shirt,Clothing,6,43.5,261.0,2019-01-13,Credit Card,Cancelled,Indore
+B-25950,CUST2016,Printers,Electronics,5,324.4,1622.0,2019-01-13,Credit Card,Delivered,Indore
+B-25950,CUST2017,Furnishings,Furniture,9,21.11,189.99,2019-01-13,Debit Card,Shipped,Indore
+B-25950,CUST2018,Hankerchief,Clothing,10,15.8,158.0,2019-01-13,Cash,Delivered,Indore
+B-25950,CUST2019,Saree,Clothing,5,27.2,136.0,2019-01-13,Cash,Delivered,Indore
+B-25950,CUST2020,Stole,Clothing,5,26.6,133.0,2019-01-13,UPI,Delivered,Indore
+B-25951,CUST2021,Stole,Clothing,2,51.0,102.0,2019-01-13,Debit Card,Delivered,Kolkata
+B-25951,CUST2022,Electronic Games,Electronics,1,50.0,50.0,2019-01-13,Credit Card,Delivered,Kolkata
+B-25951,CUST2023,Hankerchief,Clothing,9,12.33,110.97,2019-01-13,Credit Card,Cancelled,Kolkata
+B-25951,CUST2024,Stole,Clothing,5,24.0,120.0,2019-01-13,Debit Card,Cancelled,Kolkata
+B-25951,CUST2025,Accessories,Electronics,1,40.0,40.0,2019-01-13,Cash,Delivered,Kolkata
+B-25951,CUST2026,Trousers,Clothing,3,83.33,249.99,2019-01-13,Cash,Cancelled,Kolkata
+B-25951,CUST2027,Stole,Clothing,2,44.5,89.0,2019-01-13,UPI,Cancelled,Kolkata
+B-25951,CUST2028,Kurti,Clothing,2,15.0,30.0,2019-01-13,Cash,Shipped,Kolkata
+B-25951,CUST2029,Phones,Electronics,2,124.0,248.0,2019-01-13,UPI,Cancelled,Kolkata
+B-25951,CUST2030,Bookcases,Furniture,2,371.0,742.0,2019-01-13,Debit Card,Delivered,Kolkata
+B-25952,CUST2031,Hankerchief,Clothing,4,3.5,14.0,2019-01-13,Cash,Shipped,Indore
+B-25952,CUST2032,Skirt,Clothing,9,9.67,87.03,2019-01-13,Cash,Shipped,Indore
+B-25952,CUST2033,Electronic Games,Electronics,4,233.75,935.0,2019-01-13,Cash,Shipped,Indore
+B-25952,CUST2034,Chairs,Furniture,3,57.67,173.01,2019-01-13,Credit Card,Delivered,Indore
+B-25952,CUST2035,Trousers,Clothing,5,70.4,352.0,2019-01-13,UPI,Delivered,Indore
+B-25952,CUST2036,Saree,Clothing,3,49.0,147.0,2019-01-13,Debit Card,Shipped,Indore
+B-25952,CUST2037,Hankerchief,Clothing,3,14.67,44.01,2019-01-13,Credit Card,Cancelled,Indore
+B-25953,CUST2038,Hankerchief,Clothing,4,5.5,22.0,2019-01-14,UPI,Cancelled,Hyderabad
+B-25953,CUST2039,Electronic Games,Electronics,2,94.0,188.0,2019-01-14,Cash,Shipped,Hyderabad
+B-25953,CUST2040,Stole,Clothing,3,27.0,81.0,2019-01-14,Debit Card,Cancelled,Hyderabad
+B-25953,CUST2041,Hankerchief,Clothing,3,14.67,44.01,2019-01-14,Cash,Shipped,Hyderabad
+B-25953,CUST2042,Accessories,Electronics,1,116.0,116.0,2019-01-14,UPI,Cancelled,Hyderabad
+B-25953,CUST2043,T-Shirt,Clothing,4,16.75,67.0,2019-01-14,Debit Card,Delivered,Hyderabad
+B-25953,CUST2044,Printers,Electronics,6,124.0,744.0,2019-01-14,Cash,Shipped,Hyderabad
+B-25953,CUST2045,Bookcases,Furniture,9,135.33,1217.97,2019-01-14,UPI,Cancelled,Hyderabad
+B-25953,CUST2046,Stole,Clothing,5,17.4,87.0,2019-01-14,UPI,Cancelled,Hyderabad
+B-25954,CUST2047,Saree,Clothing,5,178.2,891.0,2019-01-14,UPI,Shipped,Ahmedabad
+B-25954,CUST2048,Phones,Electronics,1,146.0,146.0,2019-01-14,Cash,Delivered,Ahmedabad
+B-25954,CUST2049,Stole,Clothing,3,14.67,44.01,2019-01-14,Debit Card,Shipped,Ahmedabad
+B-25954,CUST2050,Leggings,Clothing,2,13.5,27.0,2019-01-14,UPI,Shipped,Ahmedabad
+B-25954,CUST2051,Shirt,Clothing,2,24.0,48.0,2019-01-14,Debit Card,Cancelled,Ahmedabad
+B-25954,CUST2052,Furnishings,Furniture,4,47.25,189.0,2019-01-14,Debit Card,Delivered,Ahmedabad
+B-25954,CUST2053,Electronic Games,Electronics,2,262.0,524.0,2019-01-14,Cash,Delivered,Ahmedabad
+B-25954,CUST2054,Electronic Games,Electronics,1,148.0,148.0,2019-01-14,Credit Card,Shipped,Ahmedabad
+B-25955,CUST2055,Accessories,Electronics,7,245.14,1715.98,2019-01-16,Cash,Shipped,Pune
+B-25955,CUST2056,Skirt,Clothing,4,11.25,45.0,2019-01-16,Cash,Cancelled,Pune
+B-25955,CUST2057,Saree,Clothing,2,19.5,39.0,2019-01-16,UPI,Shipped,Pune
+B-25955,CUST2058,Stole,Clothing,5,22.0,110.0,2019-01-16,UPI,Delivered,Pune
+B-25955,CUST2059,T-Shirt,Clothing,3,18.0,54.0,2019-01-16,Credit Card,Cancelled,Pune
+B-25955,CUST2060,Printers,Electronics,3,318.0,954.0,2019-01-16,Debit Card,Cancelled,Pune
+B-25955,CUST2061,Bookcases,Furniture,8,365.88,2927.04,2019-01-16,UPI,Cancelled,Pune
+B-25955,CUST2062,T-Shirt,Clothing,9,32.67,294.03,2019-01-16,Debit Card,Shipped,Pune
+B-25955,CUST2063,Phones,Electronics,5,40.0,200.0,2019-01-16,UPI,Cancelled,Pune
+B-25956,CUST2064,Shirt,Clothing,4,22.25,89.0,2019-01-17,Debit Card,Shipped,Mumbai
+B-25956,CUST2065,Hankerchief,Clothing,2,29.5,59.0,2019-01-17,UPI,Shipped,Mumbai
+B-25956,CUST2066,Hankerchief,Clothing,3,11.0,33.0,2019-01-17,UPI,Cancelled,Mumbai
+B-25956,CUST2067,Phones,Electronics,4,118.5,474.0,2019-01-17,Credit Card,Delivered,Mumbai
+B-25956,CUST2068,Phones,Electronics,2,70.0,140.0,2019-01-17,Credit Card,Shipped,Mumbai
+B-25957,CUST2069,Stole,Clothing,3,49.0,147.0,2019-01-18,Cash,Cancelled,Indore
+B-25957,CUST2070,Saree,Clothing,1,16.0,16.0,2019-01-18,Cash,Shipped,Indore
+B-25957,CUST2071,Bookcases,Furniture,9,128.56,1157.04,2019-01-18,UPI,Delivered,Indore
+B-25958,CUST2072,Hankerchief,Clothing,2,52.5,105.0,2019-01-18,Credit Card,Shipped,Kolkata
+B-25958,CUST2073,Saree,Clothing,3,120.0,360.0,2019-01-18,Credit Card,Delivered,Kolkata
+B-25959,CUST2074,Phones,Electronics,2,126.0,252.0,2019-01-18,Cash,Shipped,Indore
+B-25959,CUST2075,Chairs,Furniture,4,170.25,681.0,2019-01-18,UPI,Delivered,Indore
+B-25959,CUST2076,Kurti,Clothing,2,16.0,32.0,2019-01-18,Cash,Cancelled,Indore
+B-25959,CUST2077,Shirt,Clothing,3,44.0,132.0,2019-01-18,Debit Card,Cancelled,Indore
+B-25959,CUST2078,Phones,Electronics,8,79.62,636.96,2019-01-18,UPI,Delivered,Indore
+B-25959,CUST2079,Chairs,Furniture,3,143.0,429.0,2019-01-18,Debit Card,Delivered,Indore
+B-25959,CUST2080,Hankerchief,Clothing,6,13.67,82.02,2019-01-18,Cash,Cancelled,Indore
+B-25959,CUST2081,Hankerchief,Clothing,2,11.5,23.0,2019-01-18,Cash,Delivered,Indore
+B-25960,CUST2082,Bookcases,Furniture,2,85.5,171.0,2019-01-18,Debit Card,Shipped,Hyderabad
+B-25961,CUST2083,Leggings,Clothing,5,6.8,34.0,2019-01-18,Cash,Cancelled,Ahmedabad
+B-25961,CUST2084,Bookcases,Furniture,3,122.0,366.0,2019-01-18,Credit Card,Delivered,Ahmedabad
+B-25961,CUST2085,Skirt,Clothing,3,8.67,26.01,2019-01-18,Cash,Shipped,Ahmedabad
+B-25961,CUST2086,Printers,Electronics,3,148.67,446.01,2019-01-18,Cash,Shipped,Ahmedabad
+B-25961,CUST2087,Shirt,Clothing,3,16.0,48.0,2019-01-18,Debit Card,Shipped,Ahmedabad
+B-25961,CUST2088,Skirt,Clothing,3,11.33,33.99,2019-01-18,Cash,Shipped,Ahmedabad
+B-25962,CUST2089,Printers,Electronics,2,130.0,260.0,2019-01-19,Debit Card,Cancelled,Pune
+B-25962,CUST2090,Electronic Games,Electronics,1,312.0,312.0,2019-01-19,Credit Card,Shipped,Pune
+B-25962,CUST2091,Bookcases,Furniture,3,181.33,543.99,2019-01-19,Debit Card,Shipped,Pune
+B-25963,CUST2092,Furnishings,Furniture,3,17.67,53.01,2019-01-19,UPI,Cancelled,Mumbai
+B-25964,CUST2093,Stole,Clothing,4,49.75,199.0,2019-01-20,Debit Card,Shipped,Indore
+B-25964,CUST2094,Saree,Clothing,5,17.8,89.0,2019-01-20,Debit Card,Shipped,Indore
+B-25964,CUST2095,Electronic Games,Electronics,11,115.45,1269.95,2019-01-20,Cash,Cancelled,Indore
+B-25964,CUST2096,Chairs,Furniture,3,115.33,345.99,2019-01-20,Credit Card,Delivered,Indore
+B-25965,CUST2097,Hankerchief,Clothing,3,5.67,17.01,2019-01-21,Credit Card,Shipped,Kolkata
+B-25966,CUST2098,Electronic Games,Electronics,6,85.0,510.0,2019-01-21,Debit Card,Cancelled,Udaipur
+B-25967,CUST2099,Skirt,Clothing,2,8.5,17.0,2019-01-21,Cash,Shipped,Allahabad
+B-25967,CUST2100,Furnishings,Furniture,4,29.75,119.0,2019-01-21,Debit Card,Cancelled,Allahabad
+B-25967,CUST2101,Saree,Clothing,9,25.44,228.96,2019-01-21,Debit Card,Shipped,Allahabad
+B-25968,CUST2102,Accessories,Electronics,7,115.86,811.02,2019-01-21,UPI,Cancelled,Amritsar
+B-25969,CUST2103,Printers,Electronics,2,360.0,720.0,2019-01-21,Credit Card,Delivered,Surat
+B-25969,CUST2104,Bookcases,Furniture,7,350.29,2452.03,2019-01-21,Cash,Shipped,Surat
+B-25969,CUST2105,T-Shirt,Clothing,6,28.5,171.0,2019-01-21,Credit Card,Cancelled,Surat
+B-25970,CUST2106,Printers,Electronics,2,101.5,203.0,2019-01-22,Debit Card,Cancelled,Mumbai
+B-25970,CUST2107,Bookcases,Furniture,2,371.0,742.0,2019-01-22,Cash,Cancelled,Mumbai
+B-25970,CUST2108,Stole,Clothing,4,27.75,111.0,2019-01-22,Debit Card,Shipped,Mumbai
+B-25970,CUST2109,Phones,Electronics,3,121.67,365.01,2019-01-22,Debit Card,Cancelled,Mumbai
+B-25971,CUST2110,Bookcases,Furniture,2,122.0,244.0,2019-01-22,UPI,Cancelled,Indore
+B-25972,CUST2111,Accessories,Electronics,2,57.5,115.0,2019-01-23,Cash,Cancelled,Udaipur
+B-25973,CUST2112,Stole,Clothing,12,47.58,570.96,2019-01-24,Debit Card,Cancelled,Allahabad
+B-25973,CUST2113,Hankerchief,Clothing,8,49.75,398.0,2019-01-24,Debit Card,Shipped,Allahabad
+B-25973,CUST2114,Shirt,Clothing,2,39.5,79.0,2019-01-24,Cash,Cancelled,Allahabad
+B-25973,CUST2115,Leggings,Clothing,5,7.8,39.0,2019-01-24,Debit Card,Shipped,Allahabad
+B-25973,CUST2116,Printers,Electronics,13,318.54,4141.02,2019-01-24,Cash,Cancelled,Allahabad
+B-25974,CUST2117,Bookcases,Furniture,2,331.0,662.0,2019-01-25,Debit Card,Cancelled,Udaipur
+B-25975,CUST2118,Skirt,Clothing,3,9.67,29.01,2019-01-25,Credit Card,Cancelled,Allahabad
+B-25976,CUST2119,T-Shirt,Clothing,4,48.25,193.0,2019-01-25,Cash,Delivered,Amritsar
+B-25977,CUST2120,Stole,Clothing,1,27.0,27.0,2019-01-27,Debit Card,Delivered,Surat
+B-25977,CUST2121,Stole,Clothing,3,24.67,74.01,2019-01-27,Cash,Delivered,Surat
+B-25977,CUST2122,T-Shirt,Clothing,4,45.0,180.0,2019-01-27,Cash,Shipped,Surat
+B-25978,CUST2123,Electronic Games,Electronics,4,265.75,1063.0,2019-01-27,Credit Card,Delivered,Mumbai
+B-25978,CUST2124,Stole,Clothing,7,48.71,340.97,2019-01-27,Credit Card,Cancelled,Mumbai
+B-25979,CUST2125,Saree,Clothing,3,186.67,560.01,2019-01-27,Debit Card,Shipped,Indore
+B-25979,CUST2126,Shirt,Clothing,2,28.5,57.0,2019-01-27,Credit Card,Cancelled,Indore
+B-25979,CUST2127,Bookcases,Furniture,2,142.0,284.0,2019-01-27,Credit Card,Delivered,Indore
+B-25979,CUST2128,Hankerchief,Clothing,2,6.0,12.0,2019-01-27,Credit Card,Cancelled,Indore
+B-25979,CUST2129,Kurti,Clothing,3,27.33,81.99,2019-01-27,Credit Card,Delivered,Indore
+B-25980,CUST2130,Kurti,Clothing,3,7.33,21.99,2019-01-27,Credit Card,Cancelled,Udaipur
+B-25981,CUST2131,Leggings,Clothing,3,14.0,42.0,2019-01-28,Debit Card,Cancelled,Delhi
+B-25981,CUST2132,Saree,Clothing,3,18.0,54.0,2019-01-28,Debit Card,Cancelled,Delhi
+B-25981,CUST2133,T-Shirt,Clothing,2,31.0,62.0,2019-01-28,Credit Card,Cancelled,Delhi
+B-25981,CUST2134,Bookcases,Furniture,2,122.5,245.0,2019-01-28,UPI,Shipped,Delhi
+B-25981,CUST2135,Phones,Electronics,5,173.4,867.0,2019-01-28,Cash,Shipped,Delhi
+B-25981,CUST2136,Stole,Clothing,3,16.0,48.0,2019-01-28,UPI,Cancelled,Delhi
+B-25982,CUST2137,Leggings,Clothing,1,13.0,13.0,2019-01-29,Credit Card,Shipped,Delhi
+B-25983,CUST2138,Saree,Clothing,2,115.0,230.0,2019-01-30,Credit Card,Shipped,Delhi
+B-25983,CUST2139,Chairs,Furniture,1,32.0,32.0,2019-01-30,Cash,Delivered,Delhi
+B-25983,CUST2140,Furnishings,Furniture,8,20.12,160.96,2019-01-30,Credit Card,Shipped,Delhi
+B-25983,CUST2141,T-Shirt,Clothing,6,8.33,49.98,2019-01-30,Debit Card,Delivered,Delhi
+B-25983,CUST2142,Bookcases,Furniture,5,112.2,561.0,2019-01-30,Cash,Cancelled,Delhi
+B-25984,CUST2143,Stole,Clothing,6,50.67,304.02,2019-01-30,UPI,Delivered,Delhi
+B-25985,CUST2144,Kurti,Clothing,4,49.25,197.0,2019-01-31,UPI,Delivered,Indore
+B-25985,CUST2145,Shirt,Clothing,4,27.0,108.0,2019-01-31,Credit Card,Cancelled,Indore
+B-25985,CUST2146,Hankerchief,Clothing,5,6.4,32.0,2019-01-31,Cash,Shipped,Indore
+B-25985,CUST2147,Stole,Clothing,4,11.0,44.0,2019-01-31,Debit Card,Shipped,Indore
+B-25986,CUST2148,Furnishings,Furniture,7,107.0,749.0,2019-01-31,UPI,Shipped,Udaipur
+B-25986,CUST2149,Leggings,Clothing,5,14.2,71.0,2019-01-31,UPI,Shipped,Udaipur
+B-25986,CUST2150,Printers,Electronics,3,162.33,486.99,2019-01-31,UPI,Delivered,Udaipur
+B-25986,CUST2151,Electronic Games,Electronics,9,102.0,918.0,2019-01-31,Cash,Delivered,Udaipur
+B-25987,CUST2152,Stole,Clothing,6,49.83,298.98,2019-01-31,UPI,Shipped,Delhi
+B-25987,CUST2153,Hankerchief,Clothing,7,12.57,87.99,2019-01-31,Credit Card,Shipped,Delhi
+B-25988,CUST2154,Skirt,Clothing,9,8.78,79.02,2019-01-31,UPI,Cancelled,Delhi
+B-25989,CUST2155,Hankerchief,Clothing,3,14.67,44.01,2019-02-01,Credit Card,Delivered,Delhi
+B-25989,CUST2156,Stole,Clothing,1,10.0,10.0,2019-02-01,Cash,Delivered,Delhi
+B-25989,CUST2157,Accessories,Electronics,1,42.0,42.0,2019-02-01,UPI,Cancelled,Delhi
+B-25989,CUST2158,Bookcases,Furniture,1,330.0,330.0,2019-02-01,Cash,Cancelled,Delhi
+B-25989,CUST2159,Hankerchief,Clothing,7,48.29,338.03,2019-02-01,UPI,Shipped,Delhi
+B-25990,CUST2160,Saree,Clothing,3,23.67,71.01,2019-02-02,Cash,Cancelled,Delhi
+B-25991,CUST2161,Shirt,Clothing,7,26.86,188.02,2019-02-03,Debit Card,Cancelled,Indore
+B-25991,CUST2162,Chairs,Furniture,2,45.0,90.0,2019-02-03,Cash,Shipped,Indore
+B-25991,CUST2163,Hankerchief,Clothing,2,6.5,13.0,2019-02-03,Credit Card,Delivered,Indore
+B-25992,CUST2164,Shirt,Clothing,3,47.0,141.0,2019-02-03,Cash,Delivered,Udaipur
+B-25993,CUST2165,Stole,Clothing,2,22.0,44.0,2019-02-03,UPI,Cancelled,Delhi
+B-25993,CUST2166,Printers,Electronics,3,203.33,609.99,2019-02-03,Debit Card,Shipped,Delhi
+B-25993,CUST2167,Tables,Furniture,5,872.6,4363.0,2019-02-03,UPI,Delivered,Delhi
+B-25993,CUST2168,Phones,Electronics,3,138.0,414.0,2019-02-03,Debit Card,Shipped,Delhi
+B-25993,CUST2169,Furnishings,Furniture,7,31.57,220.99,2019-02-03,Debit Card,Delivered,Delhi
+B-25993,CUST2170,Furnishings,Furniture,4,50.25,201.0,2019-02-03,Debit Card,Shipped,Delhi
+B-25993,CUST2171,Printers,Electronics,1,173.0,173.0,2019-02-03,Debit Card,Delivered,Delhi
+B-25994,CUST2172,Phones,Electronics,5,39.2,196.0,2019-02-03,UPI,Delivered,Delhi
+B-25995,CUST2173,Bookcases,Furniture,3,438.0,1314.0,2019-02-04,UPI,Delivered,Delhi
+B-25996,CUST2174,Skirt,Clothing,6,10.33,61.98,2019-02-04,Cash,Shipped,Delhi
+B-25996,CUST2175,Hankerchief,Clothing,2,15.5,31.0,2019-02-04,UPI,Delivered,Delhi
+B-25996,CUST2176,Furnishings,Furniture,2,108.5,217.0,2019-02-04,Debit Card,Cancelled,Delhi
+B-25996,CUST2177,Shirt,Clothing,6,47.67,286.02,2019-02-04,Credit Card,Delivered,Delhi
+B-25996,CUST2178,Phones,Electronics,2,166.5,333.0,2019-02-04,Credit Card,Delivered,Delhi
+B-25996,CUST2179,Stole,Clothing,2,23.5,47.0,2019-02-04,Debit Card,Cancelled,Delhi
+B-25996,CUST2180,Saree,Clothing,1,18.0,18.0,2019-02-04,UPI,Cancelled,Delhi
+B-25997,CUST2181,Hankerchief,Clothing,3,5.33,15.99,2019-02-04,UPI,Delivered,Indore
+B-25997,CUST2182,Electronic Games,Electronics,2,115.5,231.0,2019-02-04,Cash,Cancelled,Indore
+B-25997,CUST2183,Bookcases,Furniture,7,327.43,2292.01,2019-02-04,Cash,Shipped,Indore
+B-25997,CUST2184,Hankerchief,Clothing,1,48.0,48.0,2019-02-04,Debit Card,Delivered,Indore
+B-25998,CUST2185,Furnishings,Furniture,5,10.0,50.0,2019-02-04,Credit Card,Cancelled,Udaipur
+B-25999,CUST2186,Stole,Clothing,1,26.0,26.0,2019-02-05,Cash,Cancelled,Delhi
+B-25999,CUST2187,Stole,Clothing,4,23.25,93.0,2019-02-05,Cash,Delivered,Delhi
+B-25999,CUST2188,Saree,Clothing,5,30.4,152.0,2019-02-05,Credit Card,Delivered,Delhi
+B-25999,CUST2189,Electronic Games,Electronics,2,25.5,51.0,2019-02-05,Credit Card,Shipped,Delhi
+B-25999,CUST2190,Stole,Clothing,8,44.0,352.0,2019-02-05,Cash,Shipped,Delhi
+B-25999,CUST2191,Phones,Electronics,2,64.5,129.0,2019-02-05,UPI,Delivered,Delhi
+B-25999,CUST2192,Shirt,Clothing,7,31.86,223.02,2019-02-05,Debit Card,Shipped,Delhi
+B-25999,CUST2193,Accessories,Electronics,3,256.67,770.01,2019-02-05,Cash,Delivered,Delhi
+B-25999,CUST2194,Hankerchief,Clothing,5,44.4,222.0,2019-02-05,Credit Card,Cancelled,Delhi
+B-25999,CUST2195,Saree,Clothing,2,107.5,215.0,2019-02-05,Debit Card,Shipped,Delhi
+B-25999,CUST2196,Furnishings,Furniture,1,109.0,109.0,2019-02-05,UPI,Cancelled,Delhi
+B-26000,CUST2197,Skirt,Clothing,4,10.75,43.0,2019-02-06,UPI,Delivered,Delhi
+B-26000,CUST2198,Printers,Electronics,3,225.33,675.99,2019-02-06,UPI,Shipped,Delhi
+B-26000,CUST2199,Chairs,Furniture,4,149.25,597.0,2019-02-06,UPI,Shipped,Delhi
+B-26001,CUST2200,Hankerchief,Clothing,2,6.5,13.0,2019-02-07,Cash,Shipped,Delhi
+B-26001,CUST2201,Furnishings,Furniture,4,37.25,149.0,2019-02-07,Cash,Delivered,Delhi
+B-26001,CUST2202,Skirt,Clothing,2,4.0,8.0,2019-02-07,Credit Card,Cancelled,Delhi
+B-26001,CUST2203,Skirt,Clothing,6,8.33,49.98,2019-02-07,Cash,Cancelled,Delhi
+B-26002,CUST2204,Stole,Clothing,3,26.67,80.01,2019-02-08,UPI,Delivered,Delhi
+B-26002,CUST2205,Saree,Clothing,5,55.2,276.0,2019-02-08,UPI,Delivered,Delhi
+B-26002,CUST2206,T-Shirt,Clothing,3,23.67,71.01,2019-02-08,Debit Card,Delivered,Delhi
+B-26002,CUST2207,Saree,Clothing,7,20.14,140.98,2019-02-08,Debit Card,Shipped,Delhi
+B-26002,CUST2208,Saree,Clothing,2,56.5,113.0,2019-02-08,Credit Card,Cancelled,Delhi
+B-26003,CUST2209,Chairs,Furniture,3,105.0,315.0,2019-02-08,UPI,Shipped,Bhopal
+B-26003,CUST2210,Hankerchief,Clothing,4,32.0,128.0,2019-02-08,Debit Card,Shipped,Bhopal
+B-26003,CUST2211,Furnishings,Furniture,6,108.67,652.02,2019-02-08,Cash,Cancelled,Bhopal
+B-26003,CUST2212,Furnishings,Furniture,6,19.0,114.0,2019-02-08,UPI,Cancelled,Bhopal
+B-26003,CUST2213,T-Shirt,Clothing,3,26.33,78.99,2019-02-08,Debit Card,Cancelled,Bhopal
+B-26003,CUST2214,Saree,Clothing,4,124.5,498.0,2019-02-08,Debit Card,Delivered,Bhopal
+B-26003,CUST2215,Tables,Furniture,2,872.5,1745.0,2019-02-08,Credit Card,Cancelled,Bhopal
+B-26003,CUST2216,Skirt,Clothing,2,8.5,17.0,2019-02-08,Cash,Shipped,Bhopal
+B-26004,CUST2217,Saree,Clothing,3,49.0,147.0,2019-02-08,Debit Card,Shipped,Jaipur
+B-26004,CUST2218,Electronic Games,Electronics,2,81.0,162.0,2019-02-08,Credit Card,Shipped,Jaipur
+B-26005,CUST2219,Stole,Clothing,3,29.0,87.0,2019-02-08,Credit Card,Delivered,Kolkata
+B-26006,CUST2220,Accessories,Electronics,5,260.2,1301.0,2019-02-09,UPI,Shipped,Bangalore
+B-26007,CUST2221,Bookcases,Furniture,2,155.5,311.0,2019-02-09,Credit Card,Shipped,Kashmir
+B-26008,CUST2222,Stole,Clothing,1,22.0,22.0,2019-02-09,Credit Card,Cancelled,Chennai
+B-26008,CUST2223,Hankerchief,Clothing,4,51.5,206.0,2019-02-09,UPI,Shipped,Chennai
+B-26008,CUST2224,Leggings,Clothing,5,11.4,57.0,2019-02-09,UPI,Cancelled,Chennai
+B-26008,CUST2225,Saree,Clothing,1,10.0,10.0,2019-02-09,UPI,Cancelled,Chennai
+B-26009,CUST2226,Printers,Electronics,2,142.5,285.0,2019-02-10,Cash,Delivered,Lucknow
+B-26009,CUST2227,Shirt,Clothing,9,21.67,195.03,2019-02-10,UPI,Shipped,Lucknow
+B-26010,CUST2228,Electronic Games,Electronics,3,175.67,527.01,2019-02-11,Debit Card,Delivered,Patna
+B-26010,CUST2229,Stole,Clothing,2,14.5,29.0,2019-02-11,UPI,Delivered,Patna
+B-26010,CUST2230,Shirt,Clothing,2,42.5,85.0,2019-02-11,UPI,Shipped,Patna
+B-26010,CUST2231,Hankerchief,Clothing,3,6.0,18.0,2019-02-11,Credit Card,Shipped,Patna
+B-26010,CUST2232,Furnishings,Furniture,5,35.2,176.0,2019-02-11,Cash,Shipped,Patna
+B-26010,CUST2233,T-Shirt,Clothing,3,18.33,54.99,2019-02-11,Cash,Delivered,Patna
+B-26011,CUST2234,Stole,Clothing,2,46.5,93.0,2019-02-12,Cash,Shipped,Ahmedabad
+B-26012,CUST2235,Saree,Clothing,2,10.5,21.0,2019-02-13,Debit Card,Shipped,Pune
+B-26013,CUST2236,Skirt,Clothing,3,9.67,29.01,2019-02-13,UPI,Cancelled,Bhopal
+B-26014,CUST2237,Chairs,Furniture,7,58.0,406.0,2019-02-13,Debit Card,Shipped,Jaipur
+B-26014,CUST2238,Chairs,Furniture,5,55.6,278.0,2019-02-13,Cash,Cancelled,Jaipur
+B-26015,CUST2239,Saree,Clothing,1,128.0,128.0,2019-02-14,UPI,Cancelled,Kolkata
+B-26016,CUST2240,Shirt,Clothing,3,24.67,74.01,2019-02-14,Cash,Cancelled,Bangalore
+B-26016,CUST2241,Hankerchief,Clothing,4,50.5,202.0,2019-02-14,Debit Card,Delivered,Bangalore
+B-26016,CUST2242,Electronic Games,Electronics,3,143.0,429.0,2019-02-14,Cash,Delivered,Bangalore
+B-26016,CUST2243,Electronic Games,Electronics,3,44.67,134.01,2019-02-14,UPI,Shipped,Bangalore
+B-26017,CUST2244,Chairs,Furniture,1,78.0,78.0,2019-02-14,UPI,Shipped,Kashmir
+B-26018,CUST2245,Furnishings,Furniture,3,108.67,326.01,2019-02-14,Cash,Cancelled,Chennai
+B-26018,CUST2246,Hankerchief,Clothing,4,15.25,61.0,2019-02-14,UPI,Shipped,Chennai
+B-26019,CUST2247,T-Shirt,Clothing,13,45.0,585.0,2019-02-15,Credit Card,Cancelled,Lucknow
+B-26020,CUST2248,Accessories,Electronics,6,53.17,319.02,2019-02-16,UPI,Shipped,Patna
+B-26021,CUST2249,Furnishings,Furniture,7,17.43,122.01,2019-02-17,Credit Card,Shipped,Thiruvananthapuram
+B-26021,CUST2250,Stole,Clothing,1,49.0,49.0,2019-02-17,UPI,Cancelled,Thiruvananthapuram
+B-26021,CUST2251,Hankerchief,Clothing,3,7.0,21.0,2019-02-17,UPI,Cancelled,Thiruvananthapuram
+B-26022,CUST2252,Phones,Electronics,8,228.0,1824.0,2019-02-18,Debit Card,Shipped,Chandigarh
+B-26023,CUST2253,Bookcases,Furniture,10,111.7,1117.0,2019-02-19,UPI,Cancelled,Chandigarh
+B-26023,CUST2254,Furnishings,Furniture,3,9.67,29.01,2019-02-19,Credit Card,Delivered,Chandigarh
+B-26023,CUST2255,Stole,Clothing,3,22.0,66.0,2019-02-19,Debit Card,Shipped,Chandigarh
+B-26023,CUST2256,Stole,Clothing,2,29.5,59.0,2019-02-19,Debit Card,Cancelled,Chandigarh
+B-26024,CUST2257,Stole,Clothing,6,28.0,168.0,2019-02-19,Cash,Delivered,Simla
+B-26025,CUST2258,Stole,Clothing,3,51.67,155.01,2019-02-19,UPI,Delivered,Gangtok
+B-26025,CUST2259,Stole,Clothing,2,16.0,32.0,2019-02-19,Cash,Cancelled,Gangtok
+B-26025,CUST2260,Hankerchief,Clothing,5,8.2,41.0,2019-02-19,Cash,Delivered,Gangtok
+B-26026,CUST2261,Hankerchief,Clothing,9,28.33,254.97,2019-02-19,Debit Card,Cancelled,Goa
+B-26026,CUST2262,Kurti,Clothing,3,8.33,24.99,2019-02-19,Credit Card,Cancelled,Goa
+B-26027,CUST2263,T-Shirt,Clothing,4,13.5,54.0,2019-02-20,Cash,Shipped,Kohima
+B-26028,CUST2264,Shirt,Clothing,2,38.5,77.0,2019-02-20,Credit Card,Delivered,Hyderabad
+B-26028,CUST2265,Accessories,Electronics,1,115.0,115.0,2019-02-20,Debit Card,Cancelled,Hyderabad
+B-26028,CUST2266,Phones,Electronics,2,636.0,1272.0,2019-02-20,Debit Card,Cancelled,Hyderabad
+B-26029,CUST2267,T-Shirt,Clothing,1,21.0,21.0,2019-02-20,Cash,Shipped,Ahmedabad
+B-26030,CUST2268,Hankerchief,Clothing,6,15.33,91.98,2019-02-21,Cash,Cancelled,Pune
+B-26030,CUST2269,Skirt,Clothing,1,11.0,11.0,2019-02-21,Cash,Cancelled,Pune
+B-26030,CUST2270,Accessories,Electronics,4,55.25,221.0,2019-02-21,Debit Card,Delivered,Pune
+B-26030,CUST2271,Stole,Clothing,5,10.0,50.0,2019-02-21,Credit Card,Shipped,Pune
+B-26030,CUST2272,Shirt,Clothing,3,29.67,89.01,2019-02-21,Credit Card,Delivered,Pune
+B-26030,CUST2273,Printers,Electronics,2,145.5,291.0,2019-02-21,Debit Card,Cancelled,Pune
+B-26031,CUST2274,Leggings,Clothing,4,16.75,67.0,2019-02-22,Cash,Cancelled,Bhopal
+B-26032,CUST2275,Saree,Clothing,5,9.4,47.0,2019-02-22,Debit Card,Cancelled,Jaipur
+B-26033,CUST2276,Accessories,Electronics,3,258.0,774.0,2019-02-22,Credit Card,Delivered,Kolkata
+B-26033,CUST2277,Bookcases,Furniture,1,143.0,143.0,2019-02-22,Credit Card,Cancelled,Kolkata
+B-26033,CUST2278,Shirt,Clothing,5,22.2,111.0,2019-02-22,Credit Card,Delivered,Kolkata
+B-26034,CUST2279,Accessories,Electronics,5,85.0,425.0,2019-02-23,Cash,Shipped,Bangalore
+B-26035,CUST2280,Saree,Clothing,11,26.45,290.95,2019-02-23,Cash,Cancelled,Kashmir
+B-26035,CUST2281,Phones,Electronics,3,173.33,519.99,2019-02-23,Cash,Cancelled,Kashmir
+B-26035,CUST2282,Electronic Games,Electronics,3,123.0,369.0,2019-02-23,Credit Card,Shipped,Kashmir
+B-26036,CUST2283,Furnishings,Furniture,7,48.71,340.97,2019-02-23,Cash,Delivered,Mumbai
+B-26037,CUST2284,Stole,Clothing,7,24.43,171.01,2019-02-23,Credit Card,Cancelled,Indore
+B-26038,CUST2285,T-Shirt,Clothing,2,20.5,41.0,2019-02-24,Credit Card,Delivered,Patna
+B-26038,CUST2286,Shirt,Clothing,3,43.33,129.99,2019-02-24,UPI,Shipped,Patna
+B-26038,CUST2287,Stole,Clothing,2,26.0,52.0,2019-02-24,Debit Card,Delivered,Patna
+B-26038,CUST2288,T-Shirt,Clothing,1,30.0,30.0,2019-02-24,UPI,Delivered,Patna
+B-26039,CUST2289,Shirt,Clothing,5,16.6,83.0,2019-02-25,Cash,Delivered,Thiruvananthapuram
+B-26040,CUST2290,Stole,Clothing,2,19.0,38.0,2019-02-26,Debit Card,Delivered,Chandigarh
+B-26040,CUST2291,Hankerchief,Clothing,4,28.25,113.0,2019-02-26,UPI,Shipped,Chandigarh
+B-26040,CUST2292,Trousers,Clothing,3,277.67,833.01,2019-02-26,Debit Card,Shipped,Chandigarh
+B-26041,CUST2293,Furnishings,Furniture,5,35.2,176.0,2019-02-27,Credit Card,Cancelled,Chandigarh
+B-26042,CUST2294,Stole,Clothing,3,12.0,36.0,2019-02-28,Cash,Shipped,Simla
+B-26043,CUST2295,Stole,Clothing,4,46.25,185.0,2019-03-01,Credit Card,Delivered,Gangtok
+B-26043,CUST2296,Hankerchief,Clothing,5,12.4,62.0,2019-03-01,UPI,Shipped,Gangtok
+B-26043,CUST2297,Hankerchief,Clothing,6,13.17,79.02,2019-03-01,Cash,Cancelled,Gangtok
+B-26043,CUST2298,Skirt,Clothing,3,10.0,30.0,2019-03-01,Debit Card,Shipped,Gangtok
+B-26043,CUST2299,Stole,Clothing,7,17.43,122.01,2019-03-01,UPI,Shipped,Gangtok
+B-26044,CUST2300,Skirt,Clothing,3,9.33,27.99,2019-03-02,UPI,Cancelled,Goa
+B-26045,CUST2301,Furnishings,Furniture,6,50.33,301.98,2019-03-03,Credit Card,Cancelled,Kohima
+B-26045,CUST2302,Stole,Clothing,7,53.71,375.97,2019-03-03,Credit Card,Cancelled,Kohima
+B-26045,CUST2303,Saree,Clothing,1,179.0,179.0,2019-03-03,Credit Card,Cancelled,Kohima
+B-26045,CUST2304,Stole,Clothing,1,27.0,27.0,2019-03-03,Debit Card,Cancelled,Kohima
+B-26046,CUST2305,Hankerchief,Clothing,8,4.0,32.0,2019-03-04,Debit Card,Shipped,Mumbai
+B-26047,CUST2306,Skirt,Clothing,5,11.0,55.0,2019-03-04,UPI,Delivered,Indore
+B-26048,CUST2307,Accessories,Electronics,2,81.5,163.0,2019-03-04,Cash,Cancelled,Pune
+B-26048,CUST2308,Chairs,Furniture,6,66.83,400.98,2019-03-04,Cash,Cancelled,Pune
+B-26048,CUST2309,Tables,Furniture,5,292.2,1461.0,2019-03-04,Credit Card,Cancelled,Pune
+B-26048,CUST2310,Trousers,Clothing,4,276.0,1104.0,2019-03-04,Cash,Cancelled,Pune
+B-26049,CUST2311,Hankerchief,Clothing,2,50.0,100.0,2019-03-05,Credit Card,Cancelled,Bhopal
+B-26050,CUST2312,T-Shirt,Clothing,7,46.43,325.01,2019-03-06,UPI,Delivered,Jaipur
+B-26050,CUST2313,Saree,Clothing,4,42.25,169.0,2019-03-06,Debit Card,Shipped,Jaipur
+B-26050,CUST2314,Phones,Electronics,4,121.75,487.0,2019-03-06,Debit Card,Delivered,Jaipur
+B-26050,CUST2315,Accessories,Electronics,2,83.0,166.0,2019-03-06,Debit Card,Cancelled,Jaipur
+B-26050,CUST2316,Saree,Clothing,3,26.33,78.99,2019-03-06,UPI,Cancelled,Jaipur
+B-26050,CUST2317,Shirt,Clothing,3,10.67,32.01,2019-03-06,UPI,Delivered,Jaipur
+B-26050,CUST2318,Stole,Clothing,2,19.0,38.0,2019-03-06,UPI,Shipped,Jaipur
+B-26050,CUST2319,Hankerchief,Clothing,6,47.33,283.98,2019-03-06,Cash,Shipped,Jaipur
+B-26050,CUST2320,Printers,Electronics,2,191.0,382.0,2019-03-06,Debit Card,Shipped,Jaipur
+B-26051,CUST2321,T-Shirt,Clothing,6,30.67,184.02,2019-03-07,Cash,Delivered,Kolkata
+B-26051,CUST2322,Bookcases,Furniture,5,135.2,676.0,2019-03-07,Credit Card,Cancelled,Kolkata
+B-26051,CUST2323,Bookcases,Furniture,5,133.8,669.0,2019-03-07,Cash,Delivered,Kolkata
+B-26051,CUST2324,Stole,Clothing,3,26.67,80.01,2019-03-07,UPI,Cancelled,Kolkata
+B-26051,CUST2325,Stole,Clothing,4,54.0,216.0,2019-03-07,UPI,Delivered,Kolkata
+B-26051,CUST2326,Hankerchief,Clothing,10,8.5,85.0,2019-03-07,Cash,Delivered,Kolkata
+B-26051,CUST2327,Saree,Clothing,2,191.0,382.0,2019-03-07,Debit Card,Shipped,Kolkata
+B-26051,CUST2328,Accessories,Electronics,2,245.0,490.0,2019-03-07,Cash,Delivered,Kolkata
+B-26051,CUST2329,Printers,Electronics,7,191.0,1337.0,2019-03-07,Credit Card,Cancelled,Kolkata
+B-26051,CUST2330,Electronic Games,Electronics,5,120.0,600.0,2019-03-07,Debit Card,Cancelled,Kolkata
+B-26052,CUST2331,Kurti,Clothing,6,13.0,78.0,2019-03-08,Cash,Shipped,Bangalore
+B-26052,CUST2332,T-Shirt,Clothing,4,25.25,101.0,2019-03-08,Debit Card,Delivered,Bangalore
+B-26052,CUST2333,Saree,Clothing,3,48.33,144.99,2019-03-08,Credit Card,Delivered,Bangalore
+B-26052,CUST2334,Kurti,Clothing,4,37.0,148.0,2019-03-08,Credit Card,Shipped,Bangalore
+B-26052,CUST2335,Shirt,Clothing,1,15.0,15.0,2019-03-08,Credit Card,Delivered,Bangalore
+B-26052,CUST2336,Stole,Clothing,2,12.5,25.0,2019-03-08,UPI,Cancelled,Bangalore
+B-26052,CUST2337,Accessories,Electronics,3,258.0,774.0,2019-03-08,Cash,Shipped,Bangalore
+B-26053,CUST2338,Skirt,Clothing,2,8.5,17.0,2019-03-09,UPI,Cancelled,Kashmir
+B-26053,CUST2339,Bookcases,Furniture,2,123.0,246.0,2019-03-09,Credit Card,Delivered,Kashmir
+B-26053,CUST2340,Saree,Clothing,7,60.71,424.97,2019-03-09,Credit Card,Shipped,Kashmir
+B-26053,CUST2341,Accessories,Electronics,3,31.0,93.0,2019-03-09,Debit Card,Cancelled,Kashmir
+B-26053,CUST2342,Bookcases,Furniture,3,198.0,594.0,2019-03-09,Credit Card,Cancelled,Kashmir
+B-26053,CUST2343,Stole,Clothing,6,14.17,85.02,2019-03-09,Credit Card,Cancelled,Kashmir
+B-26053,CUST2344,Skirt,Clothing,3,9.0,27.0,2019-03-09,UPI,Delivered,Kashmir
+B-26053,CUST2345,Chairs,Furniture,1,120.0,120.0,2019-03-09,Cash,Cancelled,Kashmir
+B-26053,CUST2346,Stole,Clothing,3,54.0,162.0,2019-03-09,UPI,Delivered,Kashmir
+B-26054,CUST2347,Hankerchief,Clothing,5,49.2,246.0,2019-03-10,Credit Card,Delivered,Mumbai
+B-26054,CUST2348,Saree,Clothing,2,44.0,88.0,2019-03-10,UPI,Cancelled,Mumbai
+B-26054,CUST2349,Shirt,Clothing,2,44.0,88.0,2019-03-10,Debit Card,Shipped,Mumbai
+B-26054,CUST2350,Accessories,Electronics,3,46.33,138.99,2019-03-10,UPI,Delivered,Mumbai
+B-26054,CUST2351,Stole,Clothing,3,46.33,138.99,2019-03-10,UPI,Cancelled,Mumbai
+B-26054,CUST2352,Stole,Clothing,5,27.6,138.0,2019-03-10,Debit Card,Shipped,Mumbai
+B-26054,CUST2353,Stole,Clothing,3,52.0,156.0,2019-03-10,Credit Card,Cancelled,Mumbai
+B-26054,CUST2354,Electronic Games,Electronics,2,279.5,559.0,2019-03-10,Cash,Shipped,Mumbai
+B-26055,CUST2355,Stole,Clothing,5,45.4,227.0,2019-03-10,UPI,Delivered,Indore
+B-26055,CUST2356,Chairs,Furniture,14,409.21,5728.94,2019-03-10,Debit Card,Delivered,Indore
+B-26055,CUST2357,T-Shirt,Clothing,2,47.0,94.0,2019-03-10,Debit Card,Cancelled,Indore
+B-26055,CUST2358,Shirt,Clothing,14,15.21,212.94,2019-03-10,UPI,Shipped,Indore
+B-26055,CUST2359,Printers,Electronics,2,125.0,250.0,2019-03-10,Credit Card,Cancelled,Indore
+B-26055,CUST2360,Saree,Clothing,1,43.0,43.0,2019-03-10,UPI,Delivered,Indore
+B-26055,CUST2361,Bookcases,Furniture,8,152.25,1218.0,2019-03-10,Cash,Cancelled,Indore
+B-26055,CUST2362,Phones,Electronics,9,74.56,671.04,2019-03-10,Cash,Shipped,Indore
+B-26055,CUST2363,Shirt,Clothing,2,28.5,57.0,2019-03-10,Cash,Cancelled,Indore
+B-26056,CUST2364,Stole,Clothing,3,23.33,69.99,2019-03-10,Credit Card,Shipped,Patna
+B-26056,CUST2365,Hankerchief,Clothing,7,6.71,46.97,2019-03-10,Debit Card,Delivered,Patna
+B-26056,CUST2366,Hankerchief,Clothing,2,16.5,33.0,2019-03-10,Credit Card,Shipped,Patna
+B-26056,CUST2367,Saree,Clothing,2,212.0,424.0,2019-03-10,Cash,Shipped,Patna
+B-26056,CUST2368,Phones,Electronics,6,65.17,391.02,2019-03-10,Cash,Shipped,Patna
+B-26056,CUST2369,Hankerchief,Clothing,2,7.5,15.0,2019-03-10,UPI,Cancelled,Patna
+B-26056,CUST2370,Hankerchief,Clothing,2,50.5,101.0,2019-03-10,Debit Card,Shipped,Patna
+B-26056,CUST2371,Hankerchief,Clothing,2,15.5,31.0,2019-03-10,Cash,Shipped,Patna
+B-26056,CUST2372,Accessories,Electronics,2,110.0,220.0,2019-03-10,Credit Card,Shipped,Patna
+B-26056,CUST2373,Bookcases,Furniture,3,71.0,213.0,2019-03-10,UPI,Shipped,Patna
+B-26056,CUST2374,Kurti,Clothing,4,4.75,19.0,2019-03-10,Credit Card,Delivered,Patna
+B-26056,CUST2375,Hankerchief,Clothing,4,51.5,206.0,2019-03-10,Credit Card,Delivered,Patna
+B-26057,CUST2376,Printers,Electronics,5,147.2,736.0,2019-03-10,UPI,Delivered,Thiruvananthapuram
+B-26057,CUST2377,T-Shirt,Clothing,4,13.5,54.0,2019-03-10,Debit Card,Shipped,Thiruvananthapuram
+B-26057,CUST2378,Bookcases,Furniture,2,329.5,659.0,2019-03-10,Cash,Cancelled,Thiruvananthapuram
+B-26057,CUST2379,Trousers,Clothing,3,74.67,224.01,2019-03-10,UPI,Delivered,Thiruvananthapuram
+B-26058,CUST2380,Hankerchief,Clothing,7,30.29,212.03,2019-03-11,Debit Card,Shipped,Chandigarh
+B-26059,CUST2381,T-Shirt,Clothing,1,20.0,20.0,2019-03-12,Credit Card,Cancelled,Chandigarh
+B-26060,CUST2382,Saree,Clothing,3,127.33,381.99,2019-03-13,Cash,Shipped,Mumbai
+B-26061,CUST2383,Accessories,Electronics,2,254.0,508.0,2019-03-14,UPI,Shipped,Indore
+B-26061,CUST2384,Printers,Electronics,3,321.67,965.01,2019-03-14,Cash,Shipped,Indore
+B-26061,CUST2385,Printers,Electronics,1,206.0,206.0,2019-03-14,UPI,Cancelled,Indore
+B-26061,CUST2386,Saree,Clothing,5,128.4,642.0,2019-03-14,Credit Card,Shipped,Indore
+B-26061,CUST2387,Stole,Clothing,2,54.5,109.0,2019-03-14,Credit Card,Shipped,Indore
+B-26061,CUST2388,T-Shirt,Clothing,2,13.5,27.0,2019-03-14,UPI,Delivered,Indore
+B-26062,CUST2389,Stole,Clothing,3,14.67,44.01,2019-03-15,Cash,Shipped,Goa
+B-26062,CUST2390,Stole,Clothing,2,25.0,50.0,2019-03-15,Credit Card,Delivered,Goa
+B-26062,CUST2391,Stole,Clothing,1,13.0,13.0,2019-03-15,Cash,Delivered,Goa
+B-26063,CUST2392,Electronic Games,Electronics,4,60.25,241.0,2019-03-15,Credit Card,Shipped,Kohima
+B-26064,CUST2393,Leggings,Clothing,5,15.0,75.0,2019-03-16,Debit Card,Shipped,Mumbai
+B-26064,CUST2394,Hankerchief,Clothing,4,15.25,61.0,2019-03-16,UPI,Cancelled,Mumbai
+B-26064,CUST2395,T-Shirt,Clothing,6,20.33,121.98,2019-03-16,Credit Card,Shipped,Mumbai
+B-26064,CUST2396,Saree,Clothing,2,11.0,22.0,2019-03-16,Cash,Delivered,Mumbai
+B-26065,CUST2397,Stole,Clothing,5,29.2,146.0,2019-03-16,Debit Card,Delivered,Indore
+B-26066,CUST2398,Saree,Clothing,2,43.0,86.0,2019-03-16,Cash,Cancelled,Pune
+B-26067,CUST2399,Bookcases,Furniture,4,154.5,618.0,2019-03-16,UPI,Shipped,Bhopal
+B-26067,CUST2400,Hankerchief,Clothing,4,13.25,53.0,2019-03-16,Credit Card,Delivered,Bhopal
+B-26067,CUST2401,Saree,Clothing,6,186.67,1120.02,2019-03-16,UPI,Delivered,Bhopal
+B-26067,CUST2402,Printers,Electronics,7,162.43,1137.01,2019-03-16,Cash,Cancelled,Bhopal
+B-26067,CUST2403,T-Shirt,Clothing,4,16.75,67.0,2019-03-16,Credit Card,Cancelled,Bhopal
+B-26068,CUST2404,Accessories,Electronics,5,38.6,193.0,2019-03-16,Credit Card,Shipped,Jaipur
+B-26069,CUST2405,Kurti,Clothing,2,27.5,55.0,2019-03-17,Debit Card,Delivered,Kolkata
+B-26070,CUST2406,Shirt,Clothing,4,13.5,54.0,2019-03-18,Cash,Delivered,Bangalore
+B-26070,CUST2407,Furnishings,Furniture,5,116.4,582.0,2019-03-18,Credit Card,Shipped,Bangalore
+B-26070,CUST2408,Trousers,Clothing,1,75.0,75.0,2019-03-18,Debit Card,Cancelled,Bangalore
+B-26070,CUST2409,Hankerchief,Clothing,2,7.0,14.0,2019-03-18,Debit Card,Cancelled,Bangalore
+B-26071,CUST2410,Hankerchief,Clothing,3,7.0,21.0,2019-03-19,Cash,Delivered,Kashmir
+B-26072,CUST2411,Electronic Games,Electronics,3,104.33,312.99,2019-03-20,UPI,Delivered,Mumbai
+B-26073,CUST2412,Hankerchief,Clothing,3,12.33,36.99,2019-03-21,Cash,Delivered,Indore
+B-26073,CUST2413,Stole,Clothing,9,32.22,289.98,2019-03-21,Cash,Delivered,Indore
+B-26073,CUST2414,Hankerchief,Clothing,4,30.5,122.0,2019-03-21,Cash,Delivered,Indore
+B-26073,CUST2415,Saree,Clothing,3,9.67,29.01,2019-03-21,UPI,Delivered,Indore
+B-26073,CUST2416,Printers,Electronics,4,378.5,1514.0,2019-03-21,Debit Card,Delivered,Indore
+B-26074,CUST2417,Leggings,Clothing,4,14.25,57.0,2019-03-21,Credit Card,Shipped,Ahmedabad
+B-26075,CUST2418,Stole,Clothing,2,17.0,34.0,2019-03-21,Cash,Delivered,Pune
+B-26076,CUST2419,Stole,Clothing,2,45.5,91.0,2019-03-21,Credit Card,Delivered,Bhopal
+B-26076,CUST2420,Shirt,Clothing,5,26.6,133.0,2019-03-21,UPI,Shipped,Bhopal
+B-26076,CUST2421,T-Shirt,Clothing,2,30.0,60.0,2019-03-21,Cash,Cancelled,Bhopal
+B-26076,CUST2422,Saree,Clothing,2,9.5,19.0,2019-03-21,Cash,Delivered,Bhopal
+B-26076,CUST2423,Bookcases,Furniture,4,112.5,450.0,2019-03-21,Cash,Cancelled,Bhopal
+B-26077,CUST2424,Hankerchief,Clothing,7,8.86,62.02,2019-03-22,UPI,Cancelled,Jaipur
+B-26078,CUST2425,Skirt,Clothing,2,8.5,17.0,2019-03-22,Debit Card,Cancelled,Kolkata
+B-26078,CUST2426,T-Shirt,Clothing,2,22.0,44.0,2019-03-22,Credit Card,Delivered,Kolkata
+B-26078,CUST2427,Electronic Games,Electronics,2,278.5,557.0,2019-03-22,UPI,Cancelled,Kolkata
+B-26078,CUST2428,Stole,Clothing,3,45.67,137.01,2019-03-22,Cash,Delivered,Kolkata
+B-26079,CUST2429,Hankerchief,Clothing,2,9.0,18.0,2019-03-22,Cash,Delivered,Bangalore
+B-26080,CUST2430,T-Shirt,Clothing,6,18.17,109.02,2019-03-22,Cash,Cancelled,Kashmir
+B-26081,CUST2431,Bookcases,Furniture,5,71.8,359.0,2019-03-22,UPI,Delivered,Chennai
+B-26081,CUST2432,Saree,Clothing,3,31.0,93.0,2019-03-22,Credit Card,Shipped,Chennai
+B-26081,CUST2433,Accessories,Electronics,3,56.33,168.99,2019-03-22,UPI,Cancelled,Chennai
+B-26081,CUST2434,Stole,Clothing,4,19.75,79.0,2019-03-22,Debit Card,Shipped,Chennai
+B-26081,CUST2435,Hankerchief,Clothing,3,8.0,24.0,2019-03-22,Debit Card,Cancelled,Chennai
+B-26081,CUST2436,Saree,Clothing,5,127.4,637.0,2019-03-22,Credit Card,Shipped,Chennai
+B-26082,CUST2437,Stole,Clothing,2,47.5,95.0,2019-03-23,Credit Card,Shipped,Lucknow
+B-26083,CUST2438,Leggings,Clothing,3,14.33,42.99,2019-03-24,Cash,Cancelled,Patna
+B-26083,CUST2439,T-Shirt,Clothing,3,48.33,144.99,2019-03-24,Cash,Shipped,Patna
+B-26083,CUST2440,Saree,Clothing,3,11.33,33.99,2019-03-24,UPI,Cancelled,Patna
+B-26083,CUST2441,Accessories,Electronics,2,71.5,143.0,2019-03-24,Debit Card,Cancelled,Patna
+B-26083,CUST2442,Accessories,Electronics,1,45.0,45.0,2019-03-24,Cash,Cancelled,Patna
+B-26084,CUST2443,Electronic Games,Electronics,4,52.25,209.0,2019-03-25,UPI,Cancelled,Thiruvananthapuram
+B-26085,CUST2444,Saree,Clothing,2,43.0,86.0,2019-03-26,UPI,Shipped,Chandigarh
+B-26085,CUST2445,Trousers,Clothing,3,495.67,1487.01,2019-03-26,Cash,Delivered,Chandigarh
+B-26085,CUST2446,Stole,Clothing,2,20.0,40.0,2019-03-26,Cash,Cancelled,Chandigarh
+B-26085,CUST2447,Saree,Clothing,3,44.0,132.0,2019-03-26,Cash,Cancelled,Chandigarh
+B-26086,CUST2448,T-Shirt,Clothing,2,21.5,43.0,2019-03-26,Debit Card,Delivered,Chandigarh
+B-26086,CUST2449,Printers,Electronics,6,127.0,762.0,2019-03-26,Credit Card,Cancelled,Chandigarh
+B-26086,CUST2450,Hankerchief,Clothing,2,12.5,25.0,2019-03-26,Cash,Shipped,Chandigarh
+B-26087,CUST2451,Saree,Clothing,7,17.0,119.0,2019-03-26,UPI,Shipped,Simla
+B-26087,CUST2452,Hankerchief,Clothing,3,15.33,45.99,2019-03-26,Credit Card,Cancelled,Simla
+B-26087,CUST2453,Electronic Games,Electronics,1,311.0,311.0,2019-03-26,Debit Card,Cancelled,Simla
+B-26087,CUST2454,Stole,Clothing,2,20.0,40.0,2019-03-26,Cash,Delivered,Simla
+B-26087,CUST2455,Stole,Clothing,8,22.5,180.0,2019-03-26,UPI,Cancelled,Simla
+B-26088,CUST2456,Hankerchief,Clothing,2,5.5,11.0,2019-03-26,UPI,Shipped,Gangtok
+B-26089,CUST2457,Kurti,Clothing,6,9.83,58.98,2019-03-26,UPI,Delivered,Goa
+B-26089,CUST2458,Hankerchief,Clothing,1,27.0,27.0,2019-03-26,UPI,Delivered,Goa
+B-26089,CUST2459,Kurti,Clothing,3,46.33,138.99,2019-03-26,Credit Card,Delivered,Goa
+B-26090,CUST2460,Stole,Clothing,3,26.67,80.01,2019-03-27,UPI,Shipped,Kohima
+B-26091,CUST2461,Stole,Clothing,3,52.67,158.01,2019-03-27,Credit Card,Cancelled,Hyderabad
+B-26091,CUST2462,Hankerchief,Clothing,4,7.25,29.0,2019-03-27,Debit Card,Delivered,Hyderabad
+B-26091,CUST2463,Leggings,Clothing,4,14.75,59.0,2019-03-27,Cash,Shipped,Hyderabad
+B-26092,CUST2464,T-Shirt,Clothing,2,48.5,97.0,2019-03-27,Debit Card,Cancelled,Ahmedabad
+B-26093,CUST2465,Saree,Clothing,1,33.0,33.0,2019-03-27,Credit Card,Cancelled,Pune
+B-26093,CUST2466,Printers,Electronics,8,355.88,2847.04,2019-03-27,Cash,Cancelled,Pune
+B-26093,CUST2467,Bookcases,Furniture,5,170.4,852.0,2019-03-27,Debit Card,Shipped,Pune
+B-26093,CUST2468,Accessories,Electronics,2,246.0,492.0,2019-03-27,Debit Card,Delivered,Pune
+B-26093,CUST2469,Leggings,Clothing,5,16.2,81.0,2019-03-27,UPI,Shipped,Pune
+B-26093,CUST2470,Hankerchief,Clothing,4,12.25,49.0,2019-03-27,Credit Card,Cancelled,Pune
+B-26093,CUST2471,Saree,Clothing,3,49.33,147.99,2019-03-27,Credit Card,Shipped,Pune
+B-26094,CUST2472,Stole,Clothing,6,25.33,151.98,2019-03-27,Credit Card,Shipped,Bhopal
+B-26095,CUST2473,Kurti,Clothing,1,6.0,6.0,2019-03-28,UPI,Cancelled,Jaipur
+B-26096,CUST2474,Leggings,Clothing,3,15.0,45.0,2019-03-28,Credit Card,Delivered,Kolkata
+B-26096,CUST2475,Saree,Clothing,2,51.5,103.0,2019-03-28,Cash,Shipped,Kolkata
+B-26096,CUST2476,Shirt,Clothing,4,35.0,140.0,2019-03-28,Debit Card,Delivered,Kolkata
+B-26096,CUST2477,Accessories,Electronics,3,29.33,87.99,2019-03-28,Cash,Delivered,Kolkata
+B-26096,CUST2478,Phones,Electronics,3,150.33,450.99,2019-03-28,Debit Card,Cancelled,Kolkata
+B-26096,CUST2479,Trousers,Clothing,3,88.0,264.0,2019-03-28,Credit Card,Delivered,Kolkata
+B-26097,CUST2480,Hankerchief,Clothing,2,48.5,97.0,2019-03-28,Cash,Cancelled,Bangalore
+B-26097,CUST2481,Hankerchief,Clothing,1,14.0,14.0,2019-03-28,Credit Card,Delivered,Bangalore
+B-26097,CUST2482,Hankerchief,Clothing,2,9.5,19.0,2019-03-28,UPI,Cancelled,Bangalore
+B-26097,CUST2483,Leggings,Clothing,2,19.5,39.0,2019-03-28,UPI,Shipped,Bangalore
+B-26097,CUST2484,Chairs,Furniture,6,30.83,184.98,2019-03-28,UPI,Delivered,Bangalore
+B-26097,CUST2485,Printers,Electronics,5,132.6,663.0,2019-03-28,Debit Card,Shipped,Bangalore
+B-26097,CUST2486,Electronic Games,Electronics,5,134.2,671.0,2019-03-28,Credit Card,Delivered,Bangalore
+B-26098,CUST2487,Accessories,Electronics,3,27.33,81.99,2019-03-29,Cash,Cancelled,Kashmir
+B-26098,CUST2488,Chairs,Furniture,3,165.67,497.01,2019-03-29,Cash,Shipped,Kashmir
+B-26098,CUST2489,Leggings,Clothing,5,19.2,96.0,2019-03-29,Debit Card,Delivered,Kashmir
+B-26098,CUST2490,Saree,Clothing,3,136.33,408.99,2019-03-29,UPI,Cancelled,Kashmir
+B-26098,CUST2491,T-Shirt,Clothing,2,29.5,59.0,2019-03-29,Credit Card,Delivered,Kashmir
+B-26098,CUST2492,Skirt,Clothing,5,9.2,46.0,2019-03-29,UPI,Delivered,Kashmir
+B-26099,CUST2493,Skirt,Clothing,1,9.0,9.0,2019-03-30,Cash,Delivered,Mumbai
+B-26099,CUST2494,Hankerchief,Clothing,4,51.75,207.0,2019-03-30,UPI,Cancelled,Mumbai
+B-26099,CUST2495,Phones,Electronics,5,167.0,835.0,2019-03-30,Credit Card,Cancelled,Mumbai
+B-26099,CUST2496,Trousers,Clothing,5,473.2,2366.0,2019-03-30,Debit Card,Shipped,Mumbai
+B-26100,CUST2497,Chairs,Furniture,2,414.0,828.0,2019-03-31,Credit Card,Cancelled,Indore
+B-26100,CUST2498,T-Shirt,Clothing,2,17.0,34.0,2019-03-31,Debit Card,Delivered,Indore
+B-26100,CUST2499,Shirt,Clothing,2,36.0,72.0,2019-03-31,UPI,Cancelled,Indore
